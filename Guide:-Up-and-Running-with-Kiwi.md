@@ -46,3 +46,9 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 * We now have an iPhone project with a working test target. Time to move on to Kiwi.
 
 ![6](http://allending.github.com/Kiwi/up_and_running_with_kiwi/7_fix_xcode_starter_test.jpeg)
+
+###
+
+# Adding Kiwi to the Project
+
+**In Progress**
