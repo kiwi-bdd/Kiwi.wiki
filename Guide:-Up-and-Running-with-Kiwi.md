@@ -34,3 +34,7 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 ![4](http://allending.github.com/Kiwi/up_and_running_with_kiwi/4_examine_test_target_bundle_loader.jpeg)
 
 ***
+
+* Click the **PhotoSection** app target and look through its build settings. The target is built with ARC (Automatic Reference Counting) enabled. Kiwi is not written to use ARC internally, but your own projects can be ARC enabled and link to a Kiwi static library without problems.
+
+![5](http://allending.github.com/Kiwi/up_and_running_with_kiwi/6_examine_app_target_arc_enabled.jpeg)
