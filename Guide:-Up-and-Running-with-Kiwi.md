@@ -1,0 +1,15 @@
+This guide is meant to be a gentle introduction to setting up Kiwi and static libraries in general for use in your own projects. If you know what you are doing, this guide could be compressed to about 6 lines, but we will go into excruciating detail and fix common build problems as they arise to serve as a learning instrument.
+
+We will start from scratch by setting up an iPhone project that is built with ARC, includes a test target, and is linked with a Kiwi static library.
+
+This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. The name of the sample project in the guide below will be PhotoSection, but it should be trivial to adapt for your own use.
+
+## Creating and Examining a New Project.
+
+![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/1_creating_new_project.png)
+
+* Create a new master detail iPhone project in Xcode 4.2, and call it PhotoSection. Make sure that the **Use Automatic Reference Counting** and **Include Unit Tests** options are checked during the project creation phase.
+
+![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/2_xcode_created_test_target.png)
+
+* Click on the PhotoSection project in the Project Navigator on the left side of Xcode. We can see that Xcode has created an app target called **PhotoSection** and a test target called **PhotoSection Tests**.
