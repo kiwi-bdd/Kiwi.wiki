@@ -6,14 +6,14 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 
 ## Creating and Examining a New Project.
 
-![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/1_creating_new_project.png)
+![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/1_creating_new_project.jpeg)
 
 * Create a new master detail iPhone project in Xcode 4.2, and call it PhotoSection. Make sure that the **Use Automatic Reference Counting** and **Include Unit Tests** options are checked during the project creation phase.
 
-![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/2_xcode_created_test_target.png)
+![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/2_xcode_created_test_target.jpeg)
 
 * Click on the PhotoSection project in the Project Navigator on the left side of Xcode. We can see that Xcode has created an app target called **PhotoSection** and a test target called **PhotoSection Tests**.
 
-![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/3_xcode_created_starter_test_file.png)
+![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/3_xcode_created_starter_test_file.jpeg)
 
 * Xcode also added starter test files called **PhotoSectionTests.h** and **PhotoSectionTests.m**. As you can see, I did some tidying up.
