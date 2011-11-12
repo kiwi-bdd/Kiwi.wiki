@@ -4,7 +4,7 @@ We will start from scratch by setting up an iPhone project that is built with AR
 
 This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. The name of the sample project in the guide below will be PhotoSection, but it should be trivial to adapt for your own use.
 
-# Creating and Examining a New Project.
+# 1. Creating and Examining a New Project.
 
 * Create a new master detail iPhone project in Xcode 4.2, and call it PhotoSection. Make sure that the **Use Automatic Reference Counting** and **Include Unit Tests** options are checked during the project creation phase.
 
@@ -49,6 +49,6 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 
 ###
 
-# Adding Kiwi to the Project
+# 2. Adding Kiwi to the Project
 
 **In Progress**
