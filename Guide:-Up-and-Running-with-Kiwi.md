@@ -14,4 +14,6 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 
 * Click on the PhotoSection project in the Project Navigator on the left side of Xcode. We can see that Xcode has created an app target called **PhotoSection** and a test target called **PhotoSection Tests**.
 
-* Xcode also added starter test files called **PhotoSectionTests.h** and **PhotoSectionTests.m**.
+![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/3_xcode_created_starter_test_file.png)
+
+* Xcode also added starter test files called **PhotoSectionTests.h** and **PhotoSectionTests.m**. As you can see, I did some tidying up.
