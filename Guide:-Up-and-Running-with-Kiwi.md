@@ -28,8 +28,8 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 * Find the **Bundle Loader** setting, and we can see that it is filled in.
 * Find the **Test Host** setting, and we can see that it is also filled in.
 * These two settings means that the test target that Xcode has created is an **Application Unit Test Target**.
-* You can find more details about what this means in comparison to a **Logic Unit Test Target** at the official Apple documentation [here](http://developer.apple.com/library/ios/#documentation/Xcode/Conceptual/ios_development_workflow/135-Unit_Testing_Applications/unit_testing_applications.html).
 * For our purposes, this is fine.
+* You can find more details about what this means in comparison to a **Logic Unit Test Target** at the official Apple documentation [here](http://developer.apple.com/library/ios/#documentation/Xcode/Conceptual/ios_development_workflow/135-Unit_Testing_Applications/unit_testing_applications.html).
 
 ![4](http://allending.github.com/Kiwi/up_and_running_with_kiwi/4_examine_test_target_bundle_loader.jpeg)
 
