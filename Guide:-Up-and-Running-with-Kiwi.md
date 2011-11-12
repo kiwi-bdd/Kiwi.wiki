@@ -42,7 +42,7 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 ***
 
 * Run the **Test** action through the **Product** menu item, or by using **Cmd-U**. It works fine although we get alerted to a failing test in PhotoSectionTests.m.
-* This shows that the test target is working fine, so lets make a quick fix as in the image below to get the test passing.
+* This shows that the test target is working fine, so lets make a quick fix as in the image below to get the test passing. Once you have made the change below run the **Test** action again to verify the issue has been fixed.
 * We now have an iPhone project with a working test target. Time to move on to Kiwi.
 
 ![6](http://allending.github.com/Kiwi/up_and_running_with_kiwi/7_fix_xcode_starter_test.jpeg)
