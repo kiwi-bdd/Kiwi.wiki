@@ -16,4 +16,4 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 
 ![Creating a new project](http://allending.github.com/Kiwi/up_and_running_with_kiwi/3_xcode_created_starter_test_file.jpeg)
 
-* Xcode also added starter test files called **PhotoSectionTests.h** and **PhotoSectionTests.m**. As you can see, I did some tidying up.
+* Xcode also added starter test files called **PhotoSectionTests.h** and **PhotoSectionTests.m**. As you can see, I also did some tidying up of the project groups in the project navigator.
