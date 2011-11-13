@@ -2,7 +2,9 @@ This guide is meant to be a gentle introduction to setting up Kiwi and static li
 
 We will start from scratch by setting up an iPhone project that is built with ARC, includes a test target, and is linked with a Kiwi static library.
 
-This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. The name of the sample project in the guide below will be PhotoSection, but it should be trivial to adapt for your own use.
+This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. Also, I expect that you will be using Clang as the compiler Xcode is using throughout. If you are running Xcode 4.2, this should already be the case.
+
+The name of the sample project in the guide below will be PhotoSection, but it should be trivial to adapt for your own use.
 
 # 1. Creating and Examining a New Project
 
@@ -109,5 +111,15 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 ![14](http://allending.github.com/Kiwi/up_and_running_with_kiwi/16_fails_no_kiwi_headers.jpeg)
 
 ###
+
+* Click on the PhotoSection project and the **PhotoSectionTests** target and bring up its build settings.
+* Look for the **User Header Search Paths** row, and add the directory that contains Kiwi.h to it as in the image below. On my machine, the path to this directory is `/Users/allen/Work/Kiwi/Kiwi`.
+* Try running the **Test** action again. It should succeed without issues this time because Kiwi.h is now visible to the compiler.
+
+![15](http://allending.github.com/Kiwi/up_and_running_with_kiwi/17_add_kiwi_to_search_path.jpeg)
+
+###
+
+# 5. Second problem - Missing symbols
 
 **In Progress**
