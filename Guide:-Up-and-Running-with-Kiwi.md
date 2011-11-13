@@ -94,17 +94,17 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 **In Progress**
 
-* Fill in the almost empty **MathSpec.m** file with the following that actually declares and defines a spec which does not have any actual examples/tests.
+* Add the following code to the almost empty **MathSpec.m** file. It declares and defines a spec which does not have any actual examples/tests.
 
-`SPEC_BEGIN(MathSpec)`
+        SPEC_BEGIN(MathSpec)
 
-`SPEC_END`
+        SPEC_END
 
 * Run the **Test** action again. Oops, we seem to have another build failure.
 
 ![16](http://allending.github.com/Kiwi/up_and_running_with_kiwi/19_empty_spec_fails.jpeg)
 
-* Click on the Xcode issue navigator (the fourth icon on the left pane). We see it complaining about undefined symbols (`_OBJC_METACLASS_$_KWSpec", referenced from:` ...).
+* Click on the Xcode Issue Navigator (the fourth icon on the left pane). We see it complaining about undefined symbols (`_OBJC_METACLASS_$_KWSpec", referenced from:` ...).
 * The problem is the test target has been compiled, but during the linking phase the source that the `SPEC_BEGIN(MathSpec)` and `SPEC_END` macros expands to compiles into object files that have to be linked against symbols in the Kiwi static library, but the linker cannot find them.
 * What we did earlier made the Kiwi headers available to the compiler, but we also need to link the target to the Kiwi static library.
 
@@ -122,3 +122,38 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 ![18](http://allending.github.com/Kiwi/up_and_running_with_kiwi/23_kiwi_static_library_added.jpeg)
 
 * Run the **Test** action again. Success! We are almost done.
+
+# 6. Final Problem - Missing Category Methods
+
+* Fill in the **MathSpec.m** file with the contents below.
+
+        #import "Kiwi.h"
+        
+        SPEC_BEGIN(MathSpec)
+        
+        describe(@"Math", ^{
+            it(@"is pretty cool", ^{
+                NSUInteger a = 16;
+                NSUInteger b = 26;
+                [[theValue(a + b) should] equal:theValue(42)];
+            });
+        });
+        
+        SPEC_END
+
+* Run the **Test** action like before.
+* We don't get a build error now, but the test runs and fails when it seems like it should pass.
+
+![19](http://allending.github.com/Kiwi/up_and_running_with_kiwi/25_writing_a_spec_fails.jpeg)
+
+* We will use the Log Navigator to figure out what went wrong. Click on the Xcode Log Navigator (the last icon on the left pane) and the select the top item in the navigator, which should be **Test PhotoSectionTests**.
+* This brings up the log for the latest test run.
+* It tells us that the test failed because of an `NSInvalidArgumentException ... unrecognized selector sent ...`.
+* The problem this time is that Kiwi uses Objective-C category methods extensively and during the linking phase, the linker omitted Kiwi symbols that appeared to be unused from the binary. 
+* Fixing this problem requires another visit to the test target build settings.
+
+![20](http://allending.github.com/Kiwi/up_and_running_with_kiwi/26_log_navigator_unrecognized_selector.jpeg)
+
+# 7. Summary
+
+**IN PROGRESS**
