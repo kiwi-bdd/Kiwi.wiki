@@ -112,7 +112,7 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 * Open the **PhotoSectionTests** target again. This time, open the Build Phases tab.
 * libKiwi.a needs to be listed in the **Link Binary With Libraries** table but it is not.
-* Click the + symbol, search for **libKiwi.a**, and add it.
+* Click the + symbol, search for **libKiwi.a**, and add it. Note that the reason **libKiwi.a** is listed here is because we added the Kiwi project to the workspace and Xcode sees that the Kiwi project has a target that builds a static library.
 
 ![18](http://allending.github.com/Kiwi/up_and_running_with_kiwi/22_add_kiwi_static_library.jpeg)
 
@@ -154,6 +154,23 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 ![20](http://allending.github.com/Kiwi/up_and_running_with_kiwi/26_log_navigator_unrecognized_selector.jpeg)
 
-# 7. Summary
+* Open up the build settings of the **PhotoSectionTests* target.
+* Look for the **Other Linker Flags** field and fill it with **-all_load**. This will force the linker to load every object from every library it sees, which in our case means that everything from **libKiwi.a** will be loaded into the target binary.
 
-**IN PROGRESS**
+![21](http://allending.github.com/Kiwi/up_and_running_with_kiwi/27_add_all_load_flag.jpeg)
+
+* Try out the **Test** action for a final time.
+* The spec should run and pass. Everything finally works.
+* Writing good specs or tests, another matter entirely.
+
+![22](http://allending.github.com/Kiwi/up_and_running_with_kiwi/28_finally_works.jpeg)
+
+# 7. Done
+
+* This guide is detail heavy on purpose, so here is the 1 minute summary of what needs to be done to get Kiwi to work:
+  * Add a test target to your app project.
+  * Bring in the Kiwi project into your workspace to make the **libKiwi.a** static library available.
+  * Make sure spec/test files are added only to the test target.
+  * Add the Kiwi headers directory to your **User Headers Search Path** of the test target.
+  * Link the test target with the Kiwi static library.
+  * Add the -all_load flag to the **Other Linker Flags** of the test target.
