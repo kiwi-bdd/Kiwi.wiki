@@ -154,7 +154,7 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 ![20](http://allending.github.com/Kiwi/up_and_running_with_kiwi/26_log_navigator_unrecognized_selector.jpeg)
 
-* Open up the build settings of the **PhotoSectionTests* target.
+* Open up the build settings of the **PhotoSectionTests** target.
 * Look for the **Other Linker Flags** field and fill it with **-all_load**. This will force the linker to load every object from every library it sees, which in our case means that everything from **libKiwi.a** will be loaded into the target binary.
 
 ![21](http://allending.github.com/Kiwi/up_and_running_with_kiwi/27_add_all_load_flag.jpeg)
