@@ -63,7 +63,7 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 ![11](http://allending.github.com/Kiwi/up_and_running_with_kiwi/13_correct_active_target.jpeg)
 
-# 3. @try-ing to use Kiwi
+# 3. @try-ing to Use Kiwi
 
 * First, a note. There are a number of configuration issues involved when using Kiwi. For instructional purposes, this guide purposefully fixes these issue only as they are encountered to simulate the typical problems many people face when setting up libraries like Kiwi for iOS projects.
 * Now that we have Kiwi in our workspace, let's create a Kiwi spec (or test) file.
@@ -86,10 +86,39 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 * Click on the PhotoSection project and the **PhotoSectionTests** target and bring up its build settings.
 * Look for the **User Header Search Paths** row, and add the directory that contains Kiwi.h to it as in the image below. On my machine, the path to this directory is `/Users/allen/Work/Kiwi/Kiwi`.
-* Try running the **Test** action again. It should succeed without issues this time because Kiwi.h is now visible to the compiler.
+* Try running the **Test** action again. It should succeed without issues this time because Kiwi.h is now visible to the compiler. You should also see some console log output about the test run.
 
 ![15](http://allending.github.com/Kiwi/up_and_running_with_kiwi/17_add_kiwi_to_search_path.jpeg)
 
-# 5. Second problem - Missing symbols
+# 5. Second problem - Undefined Symbols
 
 **In Progress**
+
+* Fill in the almost empty **MathSpec.m** file with the following that actually declares and defines a spec which does not have any actual examples/tests.
+
+`SPEC_BEGIN(MathSpec)`
+
+`SPEC_END`
+
+* Run the **Test** action again. Oops, we seem to have another build failure.
+
+![16](http://allending.github.com/Kiwi/up_and_running_with_kiwi/19_empty_spec_fails.jpeg)
+
+* Click on the Xcode issue navigator (the fourth icon on the left pane). We see it complaining about undefined symbols (`_OBJC_METACLASS_$_KWSpec", referenced from:` ...).
+* The problem is the test target has been compiled, but during the linking phase the source that the `SPEC_BEGIN(MathSpec)` and `SPEC_END` macros expands to compiles into object files that have to be linked against symbols in the Kiwi static library, but the linker cannot find them.
+* What we did earlier made the Kiwi headers available to the compiler, but we also need to link the target to the Kiwi static library.
+
+![17](http://allending.github.com/Kiwi/up_and_running_with_kiwi/20_issue_navigator_undefined_symbol.jpeg)
+
+* Open the **PhotoSectionTests** target again. This time, open the Build Phases tab.
+* libKiwi.a needs to be listed in the **Link Binary With Libraries** table but it is not.
+* Click the + symbol, search for **libKiwi.a**, and add it.
+
+![18](http://allending.github.com/Kiwi/up_and_running_with_kiwi/22_add_kiwi_static_library.jpeg)
+
+* A **libKiwi.a** item should also show up in the table and in the Project Navigator.
+* You can drag the **libKiwi.a** item in the Project Navigator to a group that pleases you like I have.
+
+![18](http://allending.github.com/Kiwi/up_and_running_with_kiwi/23_kiwi_static_library_added.jpeg)
+
+* Run the **Test** action again. Success! We are almost done.
