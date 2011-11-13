@@ -1,4 +1,4 @@
-This guide is meant to be a gentle introduction to setting up Kiwi and static libraries in general for use in your own projects. If you know what you are doing, this guide could be compressed to about 6 lines, but we will go into excruciating detail and fix common build problems as they arise to serve as a learning instrument.
+This guide is meant to be a gentle introduction to setting up Kiwi and static libraries in general for use in your own projects. If you know what you are doing, this guide could be compressed to about 6 pithy lines, but we will go into excruciating detail and fix common build problems as they arise to serve as a learning instrument.
 
 We will start from scratch by setting up an iPhone project that is built with ARC, includes a test target, and is linked with a Kiwi static library.
 
@@ -85,6 +85,14 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 
 # 3. @try-ing to use Kiwi
 
-* First a note. There are a number of configuration issues involved when using Kiwi. For instructional purposes, this guide purposefully fixes these issue only as they are encountered to simulate the typical problems many people face when setting up libraries like Kiwi for iOS projects.
+* First, a note. There are a number of configuration issues involved when using Kiwi. For instructional purposes, this guide purposefully fixes these issue only as they are encountered to simulate the typical problems many people face when setting up libraries like Kiwi for iOS projects.
+* Now that we have Kiwi in our workspace, let's create a Kiwi spec (or test) file.
+* Create a new empty file called **MathSpec.m**. I recommend using the **Other->Empty** file template to avoid the noise present in the other file templates. Note that you do not need a **.h** file because the spec will be defined completely in the **.m** .
+* It is neater if **MathSpec.m** is created in the Tests group in the Project Navigator.
+* _Importantly_, make sure that during the file creation phase, **MathSpec.m** is added to the **PhotoSection Tests** target, and not the **PhotoSection** target. Every spec/test file you ever create should only ever be added to test target, or the compiled source for the spec will end up in your app!
+
+![12](http://allending.github.com/Kiwi/up_and_running_with_kiwi/14_create_spec_file.jpeg)
+
+###
 
 **In Progress**
