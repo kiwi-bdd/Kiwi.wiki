@@ -12,19 +12,13 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 ![1](http://allending.github.com/Kiwi/up_and_running_with_kiwi/1_creating_new_project.jpeg)
 
-***
-
 * Click on the PhotoSection project in the Project Navigator on the left side of Xcode. We can see that Xcode has created an app target called **PhotoSection** and a test target called **PhotoSection Tests**.
 
 ![2](http://allending.github.com/Kiwi/up_and_running_with_kiwi/2_xcode_created_test_target.jpeg)
 
-***
-
 * Xcode also added starter test files called **PhotoSectionTests.h** and **PhotoSectionTests.m**. As you can see, I also did some tidying up of the project groups in the project navigator.
 
 ![3](http://allending.github.com/Kiwi/up_and_running_with_kiwi/3_xcode_created_starter_test_file.jpeg)
-
-***
 
 * Let's examine the test target Xcode created for us. Click on the **PhotoSection Tests** target and then on **Build Settings**.
 * Find the **Bundle Loader** setting, and we can see that it is filled in.
@@ -35,21 +29,15 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 ![4](http://allending.github.com/Kiwi/up_and_running_with_kiwi/4_examine_test_target_bundle_loader.jpeg)
 
-***
-
 * Click the **PhotoSection** app target and look through its build settings. The target is built with ARC (Automatic Reference Counting) enabled. Kiwi is not written to use ARC internally, but your own projects can be ARC enabled and link to a Kiwi static library without problems.
 
 ![5](http://allending.github.com/Kiwi/up_and_running_with_kiwi/6_examine_app_target_arc_enabled.jpeg)
-
-***
 
 * Run the **Test** action through the **Product** menu item, or by using **Cmd-U**. It works fine although we get alerted to a failing test in PhotoSectionTests.m.
 * This shows that the test target is working fine, so lets make a quick fix as in the image below to get the test passing. Once you have made the change below run the **Test** action again to verify the issue has been fixed.
 * We now have an iPhone project with a working test target. Time to move on to Kiwi.
 
 ![6](http://allending.github.com/Kiwi/up_and_running_with_kiwi/7_fix_xcode_starter_test.jpeg)
-
-###
 
 # 2. Adding Kiwi to the Project
 
@@ -59,31 +47,21 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 ![7](http://allending.github.com/Kiwi/up_and_running_with_kiwi/8_drag_kiwi_into_workspace_good.jpeg)
 
-###
-
 * Xcode will prompt you about creating a workspace. Accept, and create the workspace file somewhere that makes sense. For the example in this guide, we have saved the workspace file in the same directory as the project file.
 
 ![8](http://allending.github.com/Kiwi/up_and_running_with_kiwi/10_xcode_prompts_to_create_workspace.jpeg)
-
-###
 
 * Once the workspace has been created, you should also also see Kiwi in the project navigator.
 
 ![9](http://allending.github.com/Kiwi/up_and_running_with_kiwi/11_workspace_created_and_kiwi_added.jpeg)
 
-###
-
 * Click on the Kiwi project in the Project Navigator. Then, examine the Kiwi target (you can ignore the KiwiTests and KiwiExamples targets). You will be able to see that the Kiwi target builds a static library with ARC disabled. 
 
 ![10](http://allending.github.com/Kiwi/up_and_running_with_kiwi/12_kiwi_static_library_arc_disabled.jpeg)
 
-###
-
 * Make sure that the active target in Xcode is **PhotoSection > iPhone (some version) Simulator**. This should already be the case, but check anyway because adding Kiwi to the workspace would have caused more targets to become available.
 
 ![11](http://allending.github.com/Kiwi/up_and_running_with_kiwi/13_correct_active_target.jpeg)
-
-###
 
 # 3. @try-ing to use Kiwi
 
@@ -95,8 +73,6 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 ![12](http://allending.github.com/Kiwi/up_and_running_with_kiwi/14_create_spec_file.jpeg)
 
-###
-
 # 4. First Problem - Missing Headers
 
 * In **MathSpec.m**, add the line `#import "Kiwi.h"` at the top. This is a convenience header that makes all the Kiwi class, function, and macro declarations visible.
@@ -104,21 +80,15 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 ![13](http://allending.github.com/Kiwi/up_and_running_with_kiwi/15_add_import_and_test.jpeg)
 
-###
-
 * It fails because we are trying to `#import "Kiwi.h"`, but for the current active target **PhotoSection**, no such file is visible to the compiler. We are going to have to tell it where to look.
 
 ![14](http://allending.github.com/Kiwi/up_and_running_with_kiwi/16_fails_no_kiwi_headers.jpeg)
-
-###
 
 * Click on the PhotoSection project and the **PhotoSectionTests** target and bring up its build settings.
 * Look for the **User Header Search Paths** row, and add the directory that contains Kiwi.h to it as in the image below. On my machine, the path to this directory is `/Users/allen/Work/Kiwi/Kiwi`.
 * Try running the **Test** action again. It should succeed without issues this time because Kiwi.h is now visible to the compiler.
 
 ![15](http://allending.github.com/Kiwi/up_and_running_with_kiwi/17_add_kiwi_to_search_path.jpeg)
-
-###
 
 # 5. Second problem - Missing symbols
 
