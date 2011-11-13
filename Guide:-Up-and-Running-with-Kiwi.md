@@ -1,4 +1,4 @@
-This guide is meant to be a gentle introduction to setting up Kiwi and static libraries in general for use in your own projects. If you know what you are doing, this guide could be compressed to about 6 pithy lines, but we will go into excruciating detail and fix common build problems as they arise to serve as a learning instrument.
+This guide is meant to be a gentle introduction to setting up Kiwi and static libraries in general for use in your own projects. If you know what you are doing, this guide could be compressed to about 6 pithy lines, but we will go into excruciating detail and fix common build problems as they arise for instructive purposes.
 
 We will start from scratch by setting up an iPhone project that is built with ARC, includes a test target, and is linked with a Kiwi static library.
 
