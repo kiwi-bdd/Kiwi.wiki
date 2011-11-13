@@ -51,4 +51,22 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 
 # 2. Adding Kiwi to the Project
 
+* The best way to use Kiwi in your project is to set up an Xcode workspace that contains both your app project and the Kiwi project, which is what we will guide you through.
+* Checkout Kiwi from GitHub somewhere onto your machine.
+* Drag the Kiwi.xcodeproj file from OS X Finder directly into Xcode's Project Navigator.
+
+![7](http://allending.github.com/Kiwi/up_and_running_with_kiwi/8_drag_kiwi_into_workspace_good.jpeg)
+
+* Xcode will prompt you about creating a workspace. Accept, and create the workspace file somewhere that makes sense. For the example in this guide, we have saved the workspace file in the same directory as the project file.
+
+![8](http://allending.github.com/Kiwi/up_and_running_with_kiwi/10_xcode_prompts_to_create_workspace.jpeg)
+
+* Once the workspace has been created, you should also also see Kiwi in the project navigator.
+
+![9](http://allending.github.com/Kiwi/up_and_running_with_kiwi/11_workspace_created_and_kiwi_added.jpeg)
+
+* Click on the Kiwi project in the Project Navigator. Then examine the Kiwi target (you can ignore the KiwiTests and KiwiExamples targets). You will be able to see that the Kiwi target builds a static library with ARC disabled.
+
+![10](http://allending.github.com/Kiwi/up_and_running_with_kiwi/12_kiwi_static_library_arc_disabled.jpeg)
+
 **In Progress**
