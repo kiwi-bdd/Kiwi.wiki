@@ -4,7 +4,7 @@ We will start from scratch by setting up an iPhone project that is built with AR
 
 This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. The name of the sample project in the guide below will be PhotoSection, but it should be trivial to adapt for your own use.
 
-# 1. Creating and Examining a New Project.
+# 1. Creating and Examining a New Project
 
 * Create a new master detail iPhone project in Xcode 4.2, and call it PhotoSection. Make sure that the **Use Automatic Reference Counting** and **Include Unit Tests** options are checked during the project creation phase.
 
@@ -57,16 +57,34 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 
 ![7](http://allending.github.com/Kiwi/up_and_running_with_kiwi/8_drag_kiwi_into_workspace_good.jpeg)
 
+###
+
 * Xcode will prompt you about creating a workspace. Accept, and create the workspace file somewhere that makes sense. For the example in this guide, we have saved the workspace file in the same directory as the project file.
 
 ![8](http://allending.github.com/Kiwi/up_and_running_with_kiwi/10_xcode_prompts_to_create_workspace.jpeg)
+
+###
 
 * Once the workspace has been created, you should also also see Kiwi in the project navigator.
 
 ![9](http://allending.github.com/Kiwi/up_and_running_with_kiwi/11_workspace_created_and_kiwi_added.jpeg)
 
-* Click on the Kiwi project in the Project Navigator. Then examine the Kiwi target (you can ignore the KiwiTests and KiwiExamples targets). You will be able to see that the Kiwi target builds a static library with ARC disabled.
+###
+
+* Click on the Kiwi project in the Project Navigator. Then, examine the Kiwi target (you can ignore the KiwiTests and KiwiExamples targets). You will be able to see that the Kiwi target builds a static library with ARC disabled. 
 
 ![10](http://allending.github.com/Kiwi/up_and_running_with_kiwi/12_kiwi_static_library_arc_disabled.jpeg)
+
+###
+
+* Make sure that the active target in Xcode is PhotoSection > iPhone (some version) Simulator. This should already be the case, but check anyway because adding Kiwi to the workspace would have caused more targets to become available.
+
+![11](http://allending.github.com/Kiwi/up_and_running_with_kiwi/13_correct_active_target.jpeg)
+
+###
+
+# 3. @try-ing to use Kiwi
+
+* First a note. There are a number of configuration issues involved when using Kiwi. For instructional purposes, this guide purposefully fixes these issue only as they are encountered to simulate the typical problems many people face when setting up libraries like Kiwi for iOS projects.
 
 **In Progress**
