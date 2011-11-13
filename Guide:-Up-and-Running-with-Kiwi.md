@@ -77,7 +77,7 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 
 ###
 
-* Make sure that the active target in Xcode is PhotoSection > iPhone (some version) Simulator. This should already be the case, but check anyway because adding Kiwi to the workspace would have caused more targets to become available.
+* Make sure that the active target in Xcode is **PhotoSection > iPhone (some version) Simulator**. This should already be the case, but check anyway because adding Kiwi to the workspace would have caused more targets to become available.
 
 ![11](http://allending.github.com/Kiwi/up_and_running_with_kiwi/13_correct_active_target.jpeg)
 
@@ -88,10 +88,25 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 * First, a note. There are a number of configuration issues involved when using Kiwi. For instructional purposes, this guide purposefully fixes these issue only as they are encountered to simulate the typical problems many people face when setting up libraries like Kiwi for iOS projects.
 * Now that we have Kiwi in our workspace, let's create a Kiwi spec (or test) file.
 * Create a new empty file called **MathSpec.m**. I recommend using the **Other->Empty** file template to avoid the noise present in the other file templates. Note that you do not need a **.h** file because the spec will be completely defined in the **.m**.
-* It is neater if **MathSpec.m** is created in the Tests group in the Project Navigator.
-* _Importantly_, make sure that during the file creation phase, **MathSpec.m** is added to the **PhotoSection Tests** target, and not the **PhotoSection** target. Every spec/test file you ever create should only ever be added to test target, or the compiled source for the spec will end up in your app!
+* It is neater if **MathSpec.m** is created in the **PhotoSection Tests** group in the Project Navigator.
+* _Importantly_, make sure that during the file creation phase, **MathSpec.m** is added to the **PhotoSectionTests** target, and not the **PhotoSection** target. Every spec/test file you ever create should only ever be added to test target, or the compiled source for the spec will end up in your app!
 
 ![12](http://allending.github.com/Kiwi/up_and_running_with_kiwi/14_create_spec_file.jpeg)
+
+###
+
+# 4. First Problem - Missing Headers
+
+* In **MathSpec.m**, add the line `#import "Kiwi.h"` at the top. This is a convenience header that makes all the Kiwi class, function, and macro declarations visible.
+* Try running the **Test** action through the **Product** menu item, or by using **Cmd-U** like before.
+
+![13](http://allending.github.com/Kiwi/up_and_running_with_kiwi/15_add_import_and_test.jpeg)
+
+###
+
+* It fails because we are trying to `#import "Kiwi.h"`, but for the current active target **PhotoSection**, no such file is visible to the compiler. We are going to have to tell it where to look.
+
+![14](http://allending.github.com/Kiwi/up_and_running_with_kiwi/16_fails_no_kiwi_headers.jpeg)
 
 ###
 
