@@ -1,4 +1,4 @@
-# Kiwi Documentation
+# Kiwi Docs
 The GitHub Kiwi wiki serves as the official documentation for the Kiwi project.
 
 ## Guides
