@@ -1,9 +1,9 @@
 # Kiwi Docs
-The GitHub Kiwi wiki serves as the official documentation for the Kiwi project.
+The Kiwi Wiki is the official documentation for the Kiwi project.
 
 ## Guides
-[Guide: Up and Running with Kiwi](https://github.com/allending/Kiwi/wiki/Guide:-Up-and-Running-with-Kiwi)
-[Kiwi FAQ] (https://github.com/allending/Kiwi/wiki/Kiwi-FAQ)
+* [Guide: Up and Running with Kiwi](https://github.com/allending/Kiwi/wiki/Guide:-Up-and-Running-with-Kiwi)
+* [Kiwi FAQ] (https://github.com/allending/Kiwi/wiki/Kiwi-FAQ)
 
 ## Spec Structure and Syntax
 _Note: These link to standalone Kiwi docs that have yet to be migrated to this Wiki._
