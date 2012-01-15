@@ -5,3 +5,8 @@ Most of UIKit requires the presence of a UIApplication to behave properly. Specs
 
 ### Q: How do I test my private/internal methods?  
 A: This is less of a Kiwi question, and goes more towards testing methodology. Instead of testing internal methods that are specific to a particular class' implementation, we recommend evaluating the structure of the class to see if the functionality that needs to be tested can be extracted into a public class of its own. Testing internal methods is inherently brittle because internal implementation details are by nature the part of a class that changes the most. Your testing experience will be much more fun when it goes through a more stable public interface for the majority of classes. [Discussion that brought about this question](https://github.com/allending/Kiwi/issues/76).
+
+### Q: Why does adding libKiwi.a result in a warning?
+A: You may see the following warning when adding libKiwi.a to your project. `ld: warning: directory not found for option '-L/Developer/Kiwi/build/Release-iphoneos'`.
+
+If you see this, make sure you are putting the Kiwi library somewhere where you have write permissions. If that does not help, create an issue. [Discussion that brought about this question](https://github.com/allending/Kiwi/issues/83).
