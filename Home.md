@@ -12,3 +12,6 @@ _Note: These link to standalone Kiwi docs that have yet to be migrated to this W
 * [Specs](http://www.kiwi-lib.info/specs.html)
 * [Expectations](http://www.kiwi-lib.info/expectations.html)
 * [Mocks and Stubs](http://www.kiwi-lib.info/mocks_and_stubs.html)
+
+## Memo
+たいこ
