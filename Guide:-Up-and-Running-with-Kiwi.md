@@ -44,9 +44,10 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 * The best way to use Kiwi in your project is to set up an Xcode workspace that contains both your app project and the Kiwi project, which is what we will guide you through.
 * add the KIF project into the ./Frameworks/KIF subdirectory of your existing app. If your project uses Git for version control, you can use submodules to make updating in the future easier:
 
-cd /path/to/MyApplicationSource
-mkdir Frameworks
-git submodule add https://github.com/allending/Kiwi.git Frameworks/Kiwi
+        cd /path/to/MyApplicationSource
+        mkdir Frameworks
+        git submodule add https://github.com/allending/Kiwi.git Frameworks/Kiwi
+
 If you're not using Git, simply download the source and copy it into the ./Frameworks/Kiwi directory.
 
 * Drag the Kiwi.xcodeproj file from OS X Finder directly into Xcode's Project Navigator.
