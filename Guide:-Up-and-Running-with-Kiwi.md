@@ -85,7 +85,7 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 ![14](http://allending.github.com/Kiwi/up_and_running_with_kiwi/16_fails_no_kiwi_headers.jpeg)
 
 * Click on the PhotoSection project and the **PhotoSectionTests** target and bring up its build settings.
-* Look for the **User Header Search Paths** row, and add the directory that contains Kiwi.h to it as in the image below. On my machine, the path to this directory is `/Users/allen/Work/Kiwi/Kiwi`.
+* Look for the **User Header Search Paths** row, and add the directory `$(BUILT_PRODUCTS_DIR)/KiwiPublicHeaders`.
 * Try running the **Test** action again. It should succeed without issues this time because Kiwi.h is now visible to the compiler. You should also see some console log output about the test run.
 
 ![15](http://allending.github.com/Kiwi/up_and_running_with_kiwi/17_add_kiwi_to_search_path.jpeg)
