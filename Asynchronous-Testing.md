@@ -24,4 +24,7 @@ This will block until the matcher is satisfied or it times out (default: 1s)
 ### Setting the acceptable timeout: 
 
 This blocks for two seconds instead of the default one second. 
+
+```objective-c
 [[expectFutureValue(fetchedData) shouldEventuallyBeforeTimingOutAfter(2.0)] equal:@"expected response data"];
+```
