@@ -1,4 +1,4 @@
-It's very common for iOS applications to have components that collaborate with the main thread via background threads. Towards this end, Kiwi supports asynchronous testing, thus enabling integration tests - testing multiple objects collaborating together - as well as unit tests (testing a single component in isolation using mocks).  
+It's very common for iOS applications to have components that collaborate with the main thread via background threads. Towards this end, Kiwi supports asynchronous testing, thus enabling integration tests - testing multiple objects collaborating together. 
 
 ### An example, using LRResty library: 
 
