@@ -1,6 +1,8 @@
 Kiwi supports asynchronous testing. This allows conducting integration tests - testing multiple objects collaborating together - as well as unit tests, given that it's very common for iOS applications to have components that collaborate with the main thread via background threads. 
 
-An example: 
+### An example, using LRResty library: 
+
+This will block until the matcher is satisfied or it times out (default: 1s)
 
 ```objective-c
     context(@"Fetching service data", ^{
@@ -19,3 +21,7 @@ An example:
     });
 ```
 
+### Setting the acceptable timeout: 
+
+This blocks for two seconds instead of the default one second. 
+[[expectFutureValue(fetchedData) shouldEventuallyBeforeTimingOutAfter(2.0)] equal:@"expected response data"];
