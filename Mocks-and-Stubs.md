@@ -51,11 +51,11 @@ Creating Protocol Mocks:
 
 ### Stubs
 
-Stubs return canned responses on selectors or message patterns. Kiwi lets you stub methods on both real objects (including Class objects) and mocks. Stubs that do not have values defined will return nil, 0, or write zeros to the return value. Stubs that return scalars need to have the value wrapped with `theValue(aValue)`.
+Stubs return canned responses on selectors or message patterns. Kiwi lets you stub methods on both real objects (including Class objects) and mocks. Stubs that do not have values defined will return nil, 0, or write zeros to the return value. Stubs that return scalars need to have the value [wrapped](https://github.com/allending/Kiwi/wiki/Expectations) with `theValue(aValue)`.
 
 All stubs are always cleared at the end of a spec example (an `it` block).
 
-Note that some caveats apply when using stubs.
+Note that some caveats apply when using stubs (see last section on this page).
 
 Stubbing selectors:
 
