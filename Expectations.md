@@ -29,7 +29,7 @@ With few exceptions, the parameters to matcher expressions are always objects (i
 
 Some Kiwi matchers supports expectations that use message patterns. When message patterns are used, they show up last in an expectation, and look like a message that would be a valid message to the subject. In the example below, `jumpToStarSystemWithIndex:3` is the message pattern.
 
-Note that some caveats apply when using message patterns.
+Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs) apply when using message patterns.
 
 	[ [ [cruiser should] receive] jumpToStarSystemWithIndex:3];
 	[cruiser jumpToStarSystemWithIndex:3];
