@@ -4,7 +4,7 @@ Mocks are objects that imitate a class, or look like they conform to a protocol.
 
 	id carMock = [Car mock];
 	[ [carMock should] beMemberOfClass:[Car class]];
-	[carMock shouldReceive:selector(currentGear) andReturn:theValue(3)];
+	[[carMock should] receive:@selector(currentGear) andReturn:theValue(3)];
 	[[theValue(carMock.currentGear) should] equal:theValue(3)];
 	
 	id carNullMock = [Car nullMock];
