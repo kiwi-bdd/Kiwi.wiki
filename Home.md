@@ -11,5 +11,5 @@ The Kiwi Wiki is the official documentation for the Kiwi project.
 ## Spec Structure and Syntax
 * [[Specs]]
 * [[Expectations]]
-* [[Asynchronous Testing]]
 * [[Mocks and Stubs]]
+* [[Asynchronous Testing]]
