@@ -1,4 +1,4 @@
-**Specs** | [[Expectations]] | [[Asynchronous Testing]] | [[Mocks and Stubs]]
+**Specs** | [[Expectations]] | [[Mocks and Stubs]] | [[Asynchronous Testing]]
 
 ### Kiwi specs have the following elements
 
