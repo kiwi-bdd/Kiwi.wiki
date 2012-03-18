@@ -1,3 +1,5 @@
+[[Specs]] | **Expectations** | [[Asynchronous Testing]] | [[Mocks and Stubs]]
+
 ### Expectations
 
 Expectations are the language you use to verify object behavior in your examples. An expectation has the form `[ [subject should] someCondition:anArgument]`, where `[subject should]` is the type of expectation and `... someCondition:anArgument]` is the matcher expression.
