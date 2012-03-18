@@ -1,3 +1,5 @@
+[[Specs]] | [[Expectations]] | **Mocks and Stubs** | [[Asynchronous Testing]]
+
 ### Mocks
 
 Mocks are objects that imitate a class, or look like they conform to a protocol. They let you focus on interaction behavior between objects before full implementations exist, and to isolate objects from dependencies that may be too expensive or unreliable to use when running specs.
