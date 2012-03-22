@@ -15,4 +15,4 @@ The Kiwi Wiki is the official documentation for the Kiwi project.
 * [[Asynchronous Testing]]
 
 ## Best Practices
-* [[Q&A]]
+* [[Best Practices: Question and Answer]]
