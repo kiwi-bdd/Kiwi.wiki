@@ -1,4 +1,14 @@
+# Condensed Guide
+  * Add a test target to your app project.
+  * Bring in the Kiwi project into your workspace to make the **libKiwi.a** static library available.
+  * Make sure spec/test files are added only to the test target.
+  * Add the Kiwi headers directory to your **User Headers Search Path** of the test target.
+  * Link the test target with the Kiwi static library.
+  * Add the -all_load flag to the **Other Linker Flags** of the test target.
+
 This guide is meant to be a gentle introduction to setting up Kiwi and static libraries in general for use in your own projects. If you know what you are doing, this guide could be compressed to about 6 pithy lines, but we will go into excruciating detail and fix common build problems as they arise for instructive purposes.
+
+# Extended Guide
 
 We will start from scratch by setting up an iPhone project that is built with ARC, includes a test target, and is linked with a Kiwi static library.
 
@@ -6,7 +16,7 @@ This guide assumes and uses screenshots of Xcode 4.2 for illustrative purposes. 
 
 The name of the sample project in the guide below will be PhotoSection, but it should be trivial to adapt for your own use.
 
-# 1. Creating and Examining a New Project
+## 1. Creating and Examining a New Project
 
 * Create a new master detail iPhone project in Xcode 4.2, and call it PhotoSection. Make sure that the **Use Automatic Reference Counting** and **Include Unit Tests** options are checked during the project creation phase.
 
@@ -39,7 +49,7 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
 ![6](http://allending.github.com/Kiwi/up_and_running_with_kiwi/7_fix_xcode_starter_test.jpeg)
 
-# 2. Adding Kiwi to the Project
+## 2. Adding Kiwi to the Project
 
 * The best way to use Kiwi in your project is to set up an Xcode workspace that contains both your app project and the Kiwi project, which is what we will guide you through.
 * add the KIF project into the ./Frameworks/KIF subdirectory of your existing app. If your project uses Git for version control, you can use submodules to make updating in the future easier:
@@ -70,7 +80,7 @@ If you're not using Git, simply download the source and copy it into the ./Frame
 
 ![11](http://allending.github.com/Kiwi/up_and_running_with_kiwi/13_correct_active_target.jpeg)
 
-# 3. @try-ing to Use Kiwi
+## 3. @try-ing to Use Kiwi
 
 * First, a note. There are a number of configuration issues involved when using Kiwi. For instructional purposes, this guide purposefully fixes these issue only as they are encountered to simulate the typical problems many people face when setting up libraries like Kiwi for iOS projects.
 * Now that we have Kiwi in our workspace, let's create a Kiwi spec (or test) file.
@@ -80,7 +90,7 @@ If you're not using Git, simply download the source and copy it into the ./Frame
 
 ![12](http://allending.github.com/Kiwi/up_and_running_with_kiwi/14_create_spec_file.jpeg)
 
-# 4. First Problem - Missing Headers
+## 4. First Problem - Missing Headers
 
 * In **MathSpec.m**, add the line `#import "Kiwi.h"` at the top. This is a convenience header that makes all the Kiwi class, function, and macro declarations visible.
 * Try running the **Test** action through the **Product** menu item, or by using **Cmd-U** like before.
@@ -97,7 +107,7 @@ If you're not using Git, simply download the source and copy it into the ./Frame
 
 ![15](http://allending.github.com/Kiwi/up_and_running_with_kiwi/17_add_kiwi_to_search_path.jpeg)
 
-# 5. Second problem - Undefined Symbols
+## 5. Second problem - Undefined Symbols
 
 **In Progress**
 
@@ -130,7 +140,7 @@ If you're not using Git, simply download the source and copy it into the ./Frame
 
 * Run the **Test** action again. Success! We are almost done.
 
-# 6. Final Problem - Missing Category Methods
+## 6. Final Problem - Missing Category Methods
 
 * Fill in the **MathSpec.m** file with the contents below.
 
@@ -171,13 +181,3 @@ If you're not using Git, simply download the source and copy it into the ./Frame
 * Writing good specs or tests, another matter entirely.
 
 ![22](http://allending.github.com/Kiwi/up_and_running_with_kiwi/28_finally_works.jpeg)
-
-# 7. Done
-
-* This guide is detail heavy on purpose, so here is the 1 minute summary of what needs to be done to get Kiwi to work:
-  * Add a test target to your app project.
-  * Bring in the Kiwi project into your workspace to make the **libKiwi.a** static library available.
-  * Make sure spec/test files are added only to the test target.
-  * Add the Kiwi headers directory to your **User Headers Search Path** of the test target.
-  * Link the test target with the Kiwi static library.
-  * Add the -all_load flag to the **Other Linker Flags** of the test target.
