@@ -1,4 +1,6 @@
-# Condensed Guide
+This guide is meant to be a gentle introduction to setting up Kiwi and static libraries in general for use in your own projects. If you know what you are doing, follow the Condensed Guide. In the Extended Guide, we will go into excruciating detail and fix common build problems as they arise for instructive purposes.
+
+## Condensed Guide
   * Add a test target to your app project.
   * Bring in the Kiwi project into your workspace to make the **libKiwi.a** static library available.
   * Make sure spec/test files are added only to the test target.
@@ -6,9 +8,7 @@
   * Link the test target with the Kiwi static library.
   * Add the -all_load flag to the **Other Linker Flags** of the test target.
 
-This guide is meant to be a gentle introduction to setting up Kiwi and static libraries in general for use in your own projects. If you know what you are doing, this guide could be compressed to about 6 pithy lines, but we will go into excruciating detail and fix common build problems as they arise for instructive purposes.
-
-# Extended Guide
+## Extended Guide
 
 We will start from scratch by setting up an iPhone project that is built with ARC, includes a test target, and is linked with a Kiwi static library.
 
