@@ -146,7 +146,7 @@ Example:
 
 ### Custom Matchers
 
-The easiest way to create a custom matcher in Kiwi is to subclass KWMatcher an override the methods in the code snippet below as appropriate.
+The easiest way to create a custom matcher in Kiwi is to subclass KWMatcher and override the methods in the code snippet below as appropriate.
 
 To make your matcher available in your spec, use `registerMatchers(namespacePrefix)` in your specs.
 
