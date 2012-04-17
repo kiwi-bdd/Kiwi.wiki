@@ -13,3 +13,27 @@
         [ [company.note should] equal:newStringValue];
     });
 ```
+
+**Answer:** My current solution.
+
+```
+    it(@"has many assignable NSString attributes ...", ^{
+        
+        NSArray *attributeNames = [NSArray arrayWithObjects:@"email", @"facebookURL", @"firstName", @"homeAddressLine1", @"homeAddressLine2", @"homeCity", @"homeCountry", @"homeState", @"imageThumbURL", @"instantMessenger", @"lastName", @"position", @"twitter", @"workAddressLine1", @"workAddressLine2", @"workCity", @"workCountry", @"workState", nil];
+        NSManagedObject *object = person;
+        
+        for (NSString *attributeName in attributeNames) {
+            NSString *newStringValue = @"Some cool string.";
+            NSString *settor = [NSString stringWithFormat:@"set%@:", attributeName];
+            NSString *gettor = [NSString stringWithFormat:@"%@", attributeName];
+            
+            // http://stackoverflow.com/questions/7017281/performselector-may-cause-a-leak-because-its-selector-is-unknown
+            #pragma clang diagnostic push
+            #pragma clang diagnostic ignored "-Warc-performSelector-leaks"
+            [object performSelector:NSSelectorFromString(settor) withObject:newStringValue];
+            [ [[person performSelector:NSSelectorFromString(gettor)] should] equal:newStringValue];
+            #pragma clang diagnostic pop
+        }
+        
+    });
+```
