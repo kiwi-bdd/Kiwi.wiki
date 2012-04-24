@@ -22,7 +22,7 @@ Mocks are objects that imitate a class, or look like they conform to a protocol.
 
 ### Null Mocks
 
-A plain mock object will raise an exception when it receives a selector or message pattern that it does not expect. Expected messages are automatically added to a mock when `stubs` or `receive` expectations are used on a mock.
+A plain mock object will raise an exception when it receives a selector or message pattern that it does not expect. Expected messages are automatically added to a mock when `stub` or `receive` expectations are used on a mock.
 
 If you don't care about mocks receiving other messages, and don't want exceptions to be raised, then use a null mock (also know as a null object).
 
