@@ -9,7 +9,7 @@ Expectations are the language you use to verify object behavior in your examples
 	[ [car should] beKindOfClass:[Car class]];
 	[ [car shouldNot] conformToProtocol:@protocol(FlyingMachine)];
 	[ [ [car should] have:4] wheels];
-	[ [theValue(car.speed) should] equal:42.0f];
+	[ [theValue(car.speed) should] equal:theValue(42.0f)];
 	[ [ [car should] receive] changeToGear:3];
 
 ### should and shouldNot
