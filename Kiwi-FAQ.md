@@ -12,5 +12,5 @@ A: You may see the following warning when adding libKiwi.a to your project. `ld:
 If you see this, make sure you are putting the Kiwi library somewhere where you have write permissions. If that does not help, create an issue. [Discussion that brought about this question](https://github.com/allending/Kiwi/issues/83).
 
 
-### Q: Why XCode shows error: Lexical or Preprocessor Issue: 'Kiwi.h' file not found 
-A: You may see the above error when building specs to run under Simulator, while test target has device base SDK. The error does not prevent tests from running, still is shown in red in XCode. To fix the error build test target for device once, e.g. use build for testing while iOS Device is selected.
+### Q: Why Xcode shows error: Lexical or Preprocessor Issue: 'Kiwi.h' file not found 
+A: You may see the above error when building specs to run under Simulator, while test target has device base SDK. The error does not prevent tests from running, still is shown in red in Xcode. To fix the error build test target for device once, e.g. use build for testing while iOS Device is selected.
