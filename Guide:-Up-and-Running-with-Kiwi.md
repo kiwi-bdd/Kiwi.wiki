@@ -105,7 +105,7 @@ If you're not using Git, simply download the source and copy it into the ./Frame
 * Look for the **User Header Search Paths** row, and add the directory `$(BUILT_PRODUCTS_DIR)/KiwiPublicHeaders`.
 * Try running the **Test** action again. It should succeed without issues this time because Kiwi.h is now visible to the compiler. You should also see some console log output about the test run.
 
-**Suggested Edit/Fix: When I follow along this alone won't find the headers. Only after I add the static lib below and thus cause the building of Kiwi when I hit command-u will it work.**
+**Suggested Edit/Fix: When I follow along this alone won't find the headers. Only after I add the static lib below and thus cause the building of Kiwi when I hit command-u will it work.** **what about setting search paths to the directory Kiwi is in?**
 
 ![15](http://allending.github.com/Kiwi/up_and_running_with_kiwi/17_add_kiwi_to_search_path.jpeg)
 
