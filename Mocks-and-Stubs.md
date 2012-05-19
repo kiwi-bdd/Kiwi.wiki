@@ -6,7 +6,7 @@ Mocks are objects that imitate a class, or look like they conform to a protocol.
 
 ```objective-c
 	id carMock = [Car mock];
-	[ [carMock should] beMemberOfClass:[Car class]];
+	[[carMock should] beMemberOfClass:[Car class]];
 	[[carMock should] receive:@selector(currentGear) andReturn:theValue(3)];
 	[[theValue(carMock.currentGear) should] equal:theValue(3)];
 	
@@ -94,17 +94,17 @@ At times, you may want to capture an argument that is passed to mock object. For
 Example:
 
 ```objective-c
-    id robotMock = [KWMock nullMockForClass:[Robot class]];
-    KWCaptureSpy *spy = [robotMock captureArgument:@selector(speak:afterDelay:whenDone:) atIndex:2];
-    
-    [[[robotMock should] receive] speak:@"Goodbye"];
-    
-    [robotMock speak:@"Hello" afterDelay:2 whenDone:^{
-        [robotMock speak:@"Goodbye"];
-    }];
-    
-    void (^block)(void) = spy.argument;
-    block();
+	id robotMock = [KWMock nullMockForClass:[Robot class]];
+	KWCaptureSpy *spy = [robotMock captureArgument:@selector(speak:afterDelay:whenDone:) atIndex:2];
+	
+	[[[robotMock should] receive] speak:@"Goodbye"];
+	
+	[robotMock speak:@"Hello" afterDelay:2 whenDone:^{
+		[robotMock speak:@"Goodbye"];
+	}];
+	
+	void (^block)(void) = spy.argument;
+	block();
 ```
 
 ### Advanced Stubs and Memory Management
