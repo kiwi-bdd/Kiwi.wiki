@@ -117,6 +117,36 @@ Selector with Any Arguments:
 * `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue withCountAtLeast:(NSUInteger)aCount]`
 * `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue withCountAtMost:(NSUInteger)aCount]`
 
+Selector with Specific Arguments:
+
+* `[[subject should] receive:(SEL)aSelector withArguments:(id)firstArgument, ...]`
+* `[[subject should] receive:(SEL)aSelector withCount:(NSUInteger)aCount arguments:(id)firstArgument, ...]`
+* `[[subject should] receive:(SEL)aSelector withCountAtLeast:(NSUInteger)aCount arguments:(id)firstArgument, ...]`
+* `[[subject should] receive:(SEL)aSelector withCountAtMost:(NSUInteger)aCount arguments:(id)firstArgument, ...]`
+* `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue withArguments:(id)firstArgument, ...]`
+* `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue withCount:(NSUInteger)aCount arguments:(id)firstArgument, ...]`
+* `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue withCountAtLeast:(NSUInteger)aCount arguments:(id)firstArgument, ...]`
+* `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue withCountAtMost:(NSUInteger)aCount arguments:(id)firstArgument, ...]`
+
+Example:
+
+```objective-c
+subject = [Cruiser cruiser];
+[[subject should] receive:@selector(energyLevelInWarpCore:) 
+    andReturn:theValue(42.0f) withCount:2 arguments:theValue(7)];
+[subject energyLevelInWarpCore:7];
+float energyLevel = [subject energyLevelInWarpCore:7];
+[[theValue(energyLevel) should] equal:theValue(42.0f)];
+```
+
+Note that you can replace arguments with the `any()` wild-cart. This is useful if you only care about some arguments:
+
+```objective-c
+id subject = [Robot robot];
+[[subject should] receive:@selector(speak:afterDelay:whenDone:) withArguments:@"Hello world",any(),any()];
+[subject speak:@"Hello world" afterDelay:3 whenDone:nil];
+```
+
 Message Pattern Form:
 
 * `[[[subject should] receive] *messagePattern*]`
