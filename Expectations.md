@@ -2,15 +2,17 @@
 
 ### Expectations
 
-Expectations are the language you use to verify object behavior in your examples. An expectation has the form `[ [subject should] someCondition:anArgument]`, where `[subject should]` is the type of expectation and `... someCondition:anArgument]` is the matcher expression.
+Expectations are the language you use to verify object behavior in your examples. An expectation has the form `[[subject should] someCondition:anArgument]`, where `[subject should]` is the type of expectation and `... someCondition:anArgument]` is the matcher expression.
 
+```objective-c
 	id car = [Car car];
 	[car shouldNotBeNil];
-	[ [car should] beKindOfClass:[Car class]];
-	[ [car shouldNot] conformToProtocol:@protocol(FlyingMachine)];
-	[ [ [car should] have:4] wheels];
-	[ [theValue(car.speed) should] equal:theValue(42.0f)];
-	[ [ [car should] receive] changeToGear:3];
+	[[car should] beKindOfClass:[Car class]];
+	[[car shouldNot] conformToProtocol:@protocol(FlyingMachine)];
+	[[[car should] have:4] wheels];
+	[[theValue(car.speed) should] equal:theValue(42.0f)];
+	[[[car should] receive] changeToGear:3];
+```
 
 ### should and shouldNot
 
@@ -22,77 +24,80 @@ By default, subject guards are also created when `[subject should]` and `[subjec
 
 With few exceptions, the parameters to matcher expressions are always objects (id's). Wherever a scalar value needs to (and can) be used where an id is expected, it should be wrapped using the `theValue(aScalar)` macro. This is also the mechanism to use when a scalar value needs to be the subject of an expectation, and when the value of a `stub` needs to be a scalar.
 
-	[ [theValue(1 + 1) should] equal:theValue(2)];
-	[ [theValue(YES) shouldNot] equal:theValue(NO)];
-	[ [theValue(20u) should] beBetween:theValue(1) and:theValue(30.0)];
-	[ [theValue(animal.mass) should] beGreaterThan:theValue(42.0f)]
-
+```objective-c
+	[[theValue(1 + 1) should] equal:theValue(2)];
+	[[theValue(YES) shouldNot] equal:theValue(NO)];
+	[[theValue(20u) should] beBetween:theValue(1) and:theValue(30.0)];
+	[[theValue(animal.mass) should] beGreaterThan:theValue(42.0f)]
+```
 ### Message Patterns
 
 Some Kiwi matchers supports expectations that use message patterns. When message patterns are used, they show up last in an expectation, and look like a message that would be a valid message to the subject. In the example below, `jumpToStarSystemWithIndex:3` is the message pattern.
 
 Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs) apply when using message patterns.
 
-	[ [ [cruiser should] receive] jumpToStarSystemWithIndex:3];
+```objective-c
+	[[[cruiser should] receive] jumpToStarSystemWithIndex:3];
 	[cruiser jumpToStarSystemWithIndex:3];
-
+```
 ### Expectations: Values and Numerics
 
 * `[subject shouldNotBeNil]`
 * `[subject shouldBeNil]`
-* `[ [subject should] beIdenticalTo:(id)anObject]` - compares id's
-* `[ [subject should] equal:(id)anObject]`
-* `[ [subject should] equal:(double)aValue withDelta:(double)aDelta]`
-* `[ [subject should] beWithin:(id)aDistance of:(id)aValue]`
-* `[ [subject should] beLessThan:(id)aValue]`
-* `[ [subject should] beLessThanOrEqualTo:(id)aValue]`
-* `[ [subject should] beGreaterThan:(id)aValue]`
-* `[ [subject should] beGreaterThanOrEqualTo:(id)aValue]`
-* `[ [subject should] beBetween:(id)aLowerEndpoint and:(id)anUpperEndpoint]`
-* `[ [subject should] beInTheIntervalFrom:(id)aLowerEndpoint to:(id)anUpperEndpoint]`
-* `[ [subject should] beTrue]`
-* `[ [subject should] beFalse]`
-* `[ [subject should] beYes]`
-* `[ [subject should] beNo]`
-* `[ [subject should] beZero]`
+* `[[subject should] beIdenticalTo:(id)anObject]` - compares id's
+* `[[subject should] equal:(id)anObject]`
+* `[[subject should] equal:(double)aValue withDelta:(double)aDelta]`
+* `[[subject should] beWithin:(id)aDistance of:(id)aValue]`
+* `[[subject should] beLessThan:(id)aValue]`
+* `[[subject should] beLessThanOrEqualTo:(id)aValue]`
+* `[[subject should] beGreaterThan:(id)aValue]`
+* `[[subject should] beGreaterThanOrEqualTo:(id)aValue]`
+* `[[subject should] beBetween:(id)aLowerEndpoint and:(id)anUpperEndpoint]`
+* `[[subject should] beInTheIntervalFrom:(id)aLowerEndpoint to:(id)anUpperEndpoint]`
+* `[[subject should] beTrue]`
+* `[[subject should] beFalse]`
+* `[[subject should] beYes]`
+* `[[subject should] beNo]`
+* `[[subject should] beZero]`
 
 ### Expectations: Object Testing
 
-* `[ [subject should] beKindOfClass:(Class)aClass]`
-* `[ [subject should] beMemberOfClass:(Class)aClass]`
-* `[ [subject should] conformToProtocol:(Protocol *)aProtocol]`
-* `[ [subject should] respondToSelector:(SEL)aSelector]`
+* `[[subject should] beKindOfClass:(Class)aClass]`
+* `[[subject should] beMemberOfClass:(Class)aClass]`
+* `[[subject should] conformToProtocol:(Protocol *)aProtocol]`
+* `[[subject should] respondToSelector:(SEL)aSelector]`
 
 ### Expectations: Collections
 
 With collection subjects:
 
-* `[ [subject should] beEmpty]`
-* `[ [subject should] contain:(id)anObject]`
-* `[ [subject should] containObjectsInArray:(NSArray *)anArray]`
-* `[ [subject should] containObjects:(id)firstObject, ...]`
-* `[ [subject should] haveCountOf:(NSUInteger)aCount]`
-* `[ [subject should] haveCountOfAtLeast:(NSUInteger)aCount]`
-* `[ [subject should] haveCountOfAtMost:(NSUInteger)aCount]`
+* `[[subject should] beEmpty]`
+* `[[subject should] contain:(id)anObject]`
+* `[[subject should] containObjectsInArray:(NSArray *)anArray]`
+* `[[subject should] containObjects:(id)firstObject, ...]`
+* `[[subject should] haveCountOf:(NSUInteger)aCount]`
+* `[[subject should] haveCountOfAtLeast:(NSUInteger)aCount]`
+* `[[subject should] haveCountOfAtMost:(NSUInteger)aCount]`
 
 With collection keys:
 
-* `[ [ [subject should] have:(NSUInteger)aCount] collectionKey]`
-* `[ [ [subject should] haveAtLeast:(NSUInteger)aCount] collectionKey]`
-* `[ [ [subject should] haveAtMost:(NSUInteger)aCount] collectionKey]`
+* `[[[subject should] have:(NSUInteger)aCount] collectionKey]`
+* `[[[subject should] haveAtLeast:(NSUInteger)aCount] collectionKey]`
+* `[[[subject should] haveAtMost:(NSUInteger)aCount] collectionKey]`
 
 If subject is a collection (e.g. NSArray), `collectionKey` can be anything since it is just syntactic sugar (`items`, for example). Otherwise, collectionKey should be a message that can be sent to subject and returns the collection to be checked against.
 
 Example:
 
+```objective-c
 	NSArray *array = [NSArray arrayWithObject:@"foo"];
-	[ [array should] have:1] item];
+	[[array should] have:1] item];
 	
 	Car *car = [Car car];
 	[car setPassengers:[NSArray arrayWithObjects:@"Eric", "Stan", nil]];
-	[ [ [ [car passengers] should] haveAtLeast:2] items];
-	[ [ [car should] haveAtLeast:2] passengers];
-
+	[[[[car passengers] should] haveAtLeast:2] items];
+	[[[car should] haveAtLeast:2] passengers];
+```
 ### Expectations: Interactions and Messages
 
 These expectations verify that specific messages are received by a subject between the period the expectation was created and the end of an example.
@@ -103,47 +108,49 @@ These expectations can be set on both real objects and mocks, but some caveats a
 
 Selector with Any Arguments:
 
-* `[ [subject should] receive:(SEL)aSelector]`
-* `[ [subject should] receive:(SEL)aSelector withCount:(NSUInteger)aCount]`
-* `[ [subject should] receive:(SEL)aSelector withCountAtLeast:(NSUInteger)aCount]`
-* `[ [subject should] receive:(SEL)aSelector withCountAtMost:(NSUInteger)aCount]`
-* `[ [subject should] receive:(SEL)aSelector andReturn:(id)aValue]`
-* `[ [subject should] receive:(SEL)aSelector andReturn:(id)aValue withCount:(NSUInteger)aCount]`
-* `[ [subject should] receive:(SEL)aSelector andReturn:(id)aValue withCountAtLeast:(NSUInteger)aCount]`
-* `[ [subject should] receive:(SEL)aSelector andReturn:(id)aValue withCountAtMost:(NSUInteger)aCount]`
+* `[[subject should] receive:(SEL)aSelector]`
+* `[[subject should] receive:(SEL)aSelector withCount:(NSUInteger)aCount]`
+* `[[subject should] receive:(SEL)aSelector withCountAtLeast:(NSUInteger)aCount]`
+* `[[subject should] receive:(SEL)aSelector withCountAtMost:(NSUInteger)aCount]`
+* `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue]`
+* `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue withCount:(NSUInteger)aCount]`
+* `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue withCountAtLeast:(NSUInteger)aCount]`
+* `[[subject should] receive:(SEL)aSelector andReturn:(id)aValue withCountAtMost:(NSUInteger)aCount]`
 
 Message Pattern Form:
 
-* `[ [ [subject should] receive] *messagePattern*]`
-* `[ [ [subject should] receiveWithCount:(NSUInteger)aCount] *messagePattern*]`
-* `[ [ [subject should] receiveWithCountAtLeast:(NSUInteger)aCount] *messagePattern*]`
-* `[ [ [subject should] receiveWithCountAtMost:(NSUInteger)aCount] *messagePattern*]`
-* `[ [ [subject should] receiveAndReturn:(id)aValue] *messagePattern*]`
-* `[ [ [subject should] receiveAndReturn:(id)aValue withCount:(NSUInteger)aCount] *messagePattern*]`
-* `[ [ [subject should] receiveAndReturn:(id)aValue withCountAtLeast:(NSUInteger)aCount] *messagePattern*]`
-* `[ [ [subject should] receiveAndReturn:(id)aValue withCountAtMost:(NSUInteger)aCount] *messagePattern*]`
+* `[[[subject should] receive] *messagePattern*]`
+* `[[[subject should] receiveWithCount:(NSUInteger)aCount] *messagePattern*]`
+* `[[[subject should] receiveWithCountAtLeast:(NSUInteger)aCount] *messagePattern*]`
+* `[[[subject should] receiveWithCountAtMost:(NSUInteger)aCount] *messagePattern*]`
+* `[[[subject should] receiveAndReturn:(id)aValue] *messagePattern*]`
+* `[[[subject should] receiveAndReturn:(id)aValue withCount:(NSUInteger)aCount] *messagePattern*]`
+* `[[[subject should] receiveAndReturn:(id)aValue withCountAtLeast:(NSUInteger)aCount] *messagePattern*]`
+* `[[[subject should] receiveAndReturn:(id)aValue withCountAtMost:(NSUInteger)aCount] *messagePattern*]`
 
 Example:
 
+```objective-c
 	id cruiser = [Cruiser cruiser];
-	[ [ [cruiser should] receiveAndReturn:theValue(42.0f) withCount:2] energyLevelInWarpCore:7];
+	[[[cruiser should] receiveAndReturn:theValue(42.0f) withCount:2] energyLevelInWarpCore:7];
 	[cruiser energyLevelInWarpCore:7];
 	float energyLevel = [cruiser energyLevelInWarpCore:7];
-	[ [theValue(energyLevel) should] equal:theValue(42.0f)];
-
+	[[theValue(energyLevel) should] equal:theValue(42.0f)];
+```
 ### Expectations: Exceptions
 
-* `[ [theBlock(^{ ... }) should] raise]`
-* `[ [theBlock(^{ ... }) should] raiseWithName:]`
-* `[ [theBlock(^{ ... }) should] raiseWithReason:(NSString *)aReason]`
-* `[ [theBlock(^{ ... }) should] raiseWithName:(NSString *)aName reason:(NSString *)aReason]`
+* `[[theBlock(^{ ... }) should] raise]`
+* `[[theBlock(^{ ... }) should] raiseWithName:]`
+* `[[theBlock(^{ ... }) should] raiseWithReason:(NSString *)aReason]`
+* `[[theBlock(^{ ... }) should] raiseWithName:(NSString *)aName reason:(NSString *)aReason]`
 
 Example:
 
-	[ [theBlock(^{
+```objective-c
+	[[theBlock(^{
 	    [NSException raise:@"FooException" reason:@"Bar-ed"];
 	}) should] raiseWithName:@"FooException" reason:@"Bar-ed"];
-
+```
 ### Custom Matchers
 
 The easiest way to create a custom matcher in Kiwi is to subclass KWMatcher and override the methods in the code snippet below as appropriate.
@@ -152,6 +159,7 @@ To make your matcher available in your spec, use `registerMatchers(namespacePref
 
 Looking at some matchers in the Kiwi sources will be more instructive (KWEqualMatcher, etc.).
 
+```objective-c
 	// Snippet from AnimalTypeMatcher.m
 	
 	#pragma mark Getting Matcher Strings
@@ -202,3 +210,4 @@ Looking at some matchers in the Kiwi sources will be more instructive (KWEqualMa
 	- (void)beTypeOfInsect:(id)anObject {
 	  self.otherSubject = anObject;
 	}
+```
