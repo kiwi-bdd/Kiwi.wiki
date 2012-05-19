@@ -17,6 +17,7 @@
 
 ### Example
 
+```objective-c
     #import "Kiwi.h"
     
     SPEC_BEGIN(SpecName)
@@ -55,7 +56,7 @@
     });
     
     SPEC_END
-
+```
 
 ### Stubs in Examples
 All [stubs](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs) are always cleared at the end of a spec example (an it block).
