@@ -14,3 +14,7 @@ If you see this, make sure you are putting the Kiwi library somewhere where you 
 
 ### Q: Why Xcode shows error: Lexical or Preprocessor Issue: 'Kiwi.h' file not found 
 A: You may see the above error when building specs to run under Simulator, while test target has device base SDK. The error does not prevent tests from running, still is shown in red in Xcode. To fix the error build test target for device once, e.g. use build for testing while iOS Device is selected.
+
+
+### Q: How do I run my tests with continuous integration (such as Jenkins)?
+A: The basic difficulty with this is that Xcode's command-line tool, xcodebuild, doesn't support running iOS tests from the command line. There are a few solutions, such as launching the simulator with [WaxSim](https://github.com/square/WaxSim), but we've had the most luck editing copies of Xcode's testing shell scripts, as described by [Stewart Gleadow](http://www.stewgleadow.com/blog/2012/02/09/running-ocunit-and-kiwi-tests-on-the-command-line/).
