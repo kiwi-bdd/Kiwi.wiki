@@ -4,7 +4,7 @@ This guide is meant to be a gentle introduction to setting up Kiwi and static li
   * Add a test target to your app project.
   * Bring in the Kiwi project into your workspace to make the **libKiwi.a** static library available.
   * Make sure spec/test files are added only to the test target.
-  * Add the Kiwi headers directory to your **User Headers Search Path** of the test target.
+  * Add the Kiwi headers directory to your **User Header Search Paths** of the test target.
   * Link the test target with the Kiwi static library.
   * Add the -all_load flag to the **Other Linker Flags** of the test target.
 
