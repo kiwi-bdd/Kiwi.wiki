@@ -13,6 +13,7 @@
 * `beforeEach(aBlock)` is run before every `it` block in all enclosed contexts. Code that actually sets up the particular context should go here.
 * `afterEach(aBlock)` is run after every `it` block in all enclosed contexts.
 * `it(aString, aBlock)` declares an example. This is where actual expectations on objects should go.
+* `specify(aBlock)` declares an example without description. This can be used for straightforward expectations. 
 * `pending(aString, aBlock)` doesn't do anything other than log a pending message to the output when run.
 
 ### Example
@@ -43,6 +44,10 @@
     
             it(@"should do something", ^{
                 [[variable should] meetSomeExpectation];
+            });
+
+            specify(^{
+                [variable shouldNotBeNil]
             });
     
             context(@"inner context", ^{
