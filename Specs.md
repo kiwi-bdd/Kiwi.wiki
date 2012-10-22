@@ -24,7 +24,7 @@
     SPEC_BEGIN(SpecName)
     
     describe(@"ClassName", ^{
-        registerMatchers("BG"); // Registers BGTangentMatcher, BGConvexMatcher, etc.
+        registerMatchers(@"BG"); // Registers BGTangentMatcher, BGConvexMatcher, etc.
         
         context(@"a state the component is in", ^{
             __block id variable = nil;
