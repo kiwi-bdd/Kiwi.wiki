@@ -56,6 +56,7 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 
         cd /path/to/MyApplicationSource
         mkdir Frameworks
+        cd ..
         git submodule add https://github.com/allending/Kiwi.git Frameworks/Kiwi
 
 If you're not using Git, simply download the source and copy it into the ./Frameworks/Kiwi directory.
