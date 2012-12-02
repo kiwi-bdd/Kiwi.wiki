@@ -35,7 +35,8 @@ The name of the sample project in the guide below will be PhotoSection, but it s
 * Find the **Test Host** setting, and we can see that it is also filled in.
 * These two settings means that the test target that Xcode has created is an **Application Unit Test Target**.
 * For our purposes, this is fine.
-* You can find more details about what this means in comparison to a **Logic Unit Test Target** at the official Apple documentation [here](http://developer.apple.com/library/ios/#documentation/Xcode/Conceptual/ios_development_workflow/135-Unit_Testing_Applications/unit_testing_applications.html).
+* You can find more details about what this means in comparison to a **Logic Unit Test Target** at the official Apple documentation [here]
+(http://developer.apple.com/library/ios/#documentation/DeveloperTools/Conceptual/UnitTesting/02-Setting_Up_Unit_Tests_in_a_Project/setting_up.html).
 
 ![4](http://allending.github.com/Kiwi/up_and_running_with_kiwi/4_examine_test_target_bundle_loader.jpeg)
 
