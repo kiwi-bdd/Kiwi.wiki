@@ -18,7 +18,7 @@ Getting Kiwi up and running with CocoaPods is easy.  If you have a project that 
 
 - Open the newly created Xcode Workspace file.
 
-- Edit the schema for your primary target (eg. MyProject), add the KiwiUnitTest target to the Tests tab (so you can do cmd-U)
+- Edit the scheme for your primary target (eg. MyProject), add the KiwiUnitTest target to the Tests tab (so you can do cmd-U)
 
 - Add the path to the Main Target's executable to the Bundle Loader build setting in the KiwiUnitTest Target : eg. `$(BUILT_PRODUCTS_DIR)/MyProject.app/MyProject`
 
