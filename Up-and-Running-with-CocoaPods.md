@@ -6,7 +6,7 @@ Getting Kiwi up and running with CocoaPods is easy.  If you have a project that 
 
 - In Xcode 4, add a Unit Test target named "KiwiUnitTest" to the application project (Add Target / Cocoa Touch Unit Test Bundle).
 
-- Add the Kiwi reference to the PodFile:
+- Add the Kiwi reference to the Podfile:
 ```
     platform :ios
     target :KiwiUnitTest, :exclusive => true do
