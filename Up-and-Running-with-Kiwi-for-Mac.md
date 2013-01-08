@@ -25,7 +25,7 @@ There will be an action sheet drop-down with options. Ensure that you have the "
 
 
 ### 2. Add Podfile
-Create a file named *Podfile*. Update the target names to match those in your app (*MacApp* and *MacAppTests* will become something like *RidgeRacer* and *RidgeRacerTests*). Add whatever other pods you'd like to either target. If you don't yet have CocoaPods, follow the directions here: https://github.com/CocoaPods/CocoaPods
+Create a file named _Podfile_. Update the target names to match those in your app (_MacApp_ and _MacAppTests_ will become something like _RidgeRacer_ and _RidgeRacerTests_). Add whatever other pods you'd like to either target. If you don't yet have CocoaPods, follow the directions here: https://github.com/CocoaPods/CocoaPods
 
 ```ruby
 
@@ -53,7 +53,7 @@ $> pod install
 
 
 ### 3. Change FRAMEWORK_SEARCH_PATHS
-Open the workspace file (*MacApp.xcworkspace* in this case), select the *MacApp* project (not *Pods*), select the *MacAppTests* target, then enter the *FRAMEWORK_SEARCH_PATHS* in the search field to narrow the options down to one. Lastly, double-click the field and change the value to $(inherited).
+Open the workspace file (_MacApp.xcworkspace_ in this case), select the _MacApp_ project (not _Pods_), select the *MacAppTests* target, then enter the *FRAMEWORK_SEARCH_PATHS* in the search field to narrow the options down to one. Lastly, double-click the field and change the value to $(inherited).
 
 <img src="https://raw.github.com/shepting/kiwi-mac-demo/master/tutorial_images/7-change_framework_search_path.png" width=300 />
 
