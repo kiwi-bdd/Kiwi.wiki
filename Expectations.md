@@ -168,6 +168,11 @@ Example:
 	float energyLevel = [cruiser energyLevelInWarpCore:7];
 	[[theValue(energyLevel) should] equal:theValue(42.0f)];
 ```
+
+### Expectations: Async Calls
+
+* `[[subject shouldEventually] receive:(SEL)aSelector]`
+
 ### Expectations: Exceptions
 
 * `[[theBlock(^{ ... }) should] raise]`
