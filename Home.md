@@ -1,5 +1,5 @@
 # Kiwi Docs
-The Kiwi Wiki is the official documentation for the Kiwi project.
+This Kiwi Wiki is the official documentation for the Kiwi project.
 
 ### Spec Structure & Syntax
 * [[Specs]]
