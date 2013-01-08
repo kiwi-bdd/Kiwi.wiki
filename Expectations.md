@@ -172,6 +172,9 @@ Example:
 ### Expectations: Async Calls
 
 * `[[subject shouldEventually] receive:(SEL)aSelector]`
+* `[[subject shouldEventually] receive:(SEL)aSelector withArguments:(id)firstArgument, ...]`
+* `...`
+
 
 ### Expectations: Exceptions
 
