@@ -10,6 +10,7 @@ To use Kiwi for the Mac, follow these basic steps.
 1. Edit test target (MacAppTests) build setting FRAMEWORK_SEARCH_PATHS to $(inherited)
 1. Remove tests, add spec, run tests (cmd + U)
 
+Sample working project file: https://github.com/shepting/kiwi-mac-demo
 
 ## Long Version
 ### 1. Create a New Project
