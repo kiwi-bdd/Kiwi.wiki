@@ -1,21 +1,17 @@
 Using Kiwi for Mac OS X Development
 =============
 
-Kiwi is an excellent unit-testing framwork for iOS and Mac. Unfortunately, it was a bit of a hassle to set up for the Mac and so I created this demo project with instructions.
+To use Kiwi for the Mac, follow these basic steps.
 
-I used CocoaPods (https://github.com/CocoaPods/CocoaPods) to do this initial install with just a few changes to add the actual test file and change one build setting.
-
-### Steps
-1. Make a new project (OS X -> Application -> Cocoa Application)
-1. Choose Unit Tests & ARC checkboxes
-1. Add the Podfile to the directory (also update the names in the Podfile)
-1. Run in the terminal: pod install
+## Short Version
+1. Make a new project using Unit Tests & ARC
+1. Create/Add Kiwi to existing Podfile
+1. Run (in the terminal): pod install
 1. Edit test target (MacAppTests) build setting FRAMEWORK_SEARCH_PATHS to $(inherited)
-1. Remove tests, add spec
-1. Test (cmd + U)
+1. Remove tests, add spec, run tests (cmd + U)
 
 
-
+## Long Version
 ### 1. Create a New Project
 First, create a new project in Xcode. In the sidebar on the left choose "Application" under the "Mac OS X" section.
 <img src="https://raw.github.com/shepting/kiwi-mac-demo/master/tutorial_images/1-create_new_project.png" width=250 />
