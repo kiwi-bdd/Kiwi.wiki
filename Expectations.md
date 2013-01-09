@@ -140,7 +140,7 @@ float energyLevel = [subject energyLevelInWarpCore:7];
 [[theValue(energyLevel) should] equal:theValue(42.0f)];
 ```
 
-Note that you can replace arguments with the `any()` wild-cart. This is useful if you only care about some arguments:
+Note that you can replace arguments with the `any()` wild-card. This is useful if you only care about some arguments:
 
 ```objective-c
 id subject = [Robot robot];
