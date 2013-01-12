@@ -18,11 +18,11 @@ Expectations are the language you use to verify object behavior in your examples
 
 `[subject should]` and `[subject shouldNot]` are expressions that prepare a receiver to receive an expectation matcher. They are followed by the actual match expression that is to be evaluated.
 
-By default, subject guards are also created when `[subject should]` and `[subject shouldNot]` are used. A message sent to nil would normally do nothing. However, you rarely want an expectation to pass trivially just because the subject is nil, so these expressions set up guards that make the example fail if they are left unacknowledged.
+By default, subject guards are also created when `[subject should]` and `[subject shouldNot]` are used. A message sent to `nil` would normally do nothing. However, you rarely want an expectation to pass trivially just because the subject is `nil`, so these expressions set up guards that make the example fail if they are left unacknowledged.
 
 ### Wrapping Scalars
 
-With few exceptions, the parameters to matcher expressions are always objects (`id`s). Wherever a scalar value needs to (and can) be used where an id is expected, it should be wrapped using the `theValue(aScalar)` macro. This is also the mechanism to use when a scalar value needs to be the subject of an expectation, and when the value of a `stub` needs to be a scalar.
+With few exceptions, the parameters to matcher expressions are always objects (`id`s). Wherever a scalar (int, float, etc.) value needs to (and can) be used where an `id` is expected, it should be wrapped using the `theValue(aScalar)` macro. This is also the mechanism to use when a scalar value needs to be the subject of an expectation, and when the value of a `stub` needs to be a scalar.
 
 ```objective-c
 	[[theValue(1 + 1) should] equal:theValue(2)];
