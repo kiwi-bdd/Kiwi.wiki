@@ -125,8 +125,8 @@ In practice, for high level application code, you probably won't need to worry a
 
 Blacklist (not safe to use):
 
-All NSObject class and NSObject protocol methods not in the whitelist (e.g. `-class`, `-superclass`, `-retain`, `-release`, etc.).
-All Kiwi objects and methods.
+* All NSObject class and NSObject protocol methods not in the whitelist (e.g. `-class`, `-superclass`, `-retain`, `-release`, etc.).
+* All Kiwi objects and methods.
 
 Whitelist (safe to use):
 
