@@ -22,7 +22,7 @@ By default, subject guards are also created when `[subject should]` and `[subjec
 
 ### Wrapping Scalars
 
-With few exceptions, the parameters to matcher expressions are always objects (id's). Wherever a scalar value needs to (and can) be used where an id is expected, it should be wrapped using the `theValue(aScalar)` macro. This is also the mechanism to use when a scalar value needs to be the subject of an expectation, and when the value of a `stub` needs to be a scalar.
+With few exceptions, the parameters to matcher expressions are always objects (`id`s). Wherever a scalar value needs to (and can) be used where an id is expected, it should be wrapped using the `theValue(aScalar)` macro. This is also the mechanism to use when a scalar value needs to be the subject of an expectation, and when the value of a `stub` needs to be a scalar.
 
 ```objective-c
 	[[theValue(1 + 1) should] equal:theValue(2)];
