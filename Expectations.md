@@ -61,6 +61,29 @@ Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs)
 * `[[subject should] beZero]`
 * `[[subject should] beNonNil]`
 
+### Expectations: Count changes
+
+* `[[theBlock(^{ ... }) should] change:^{ return (NSInteger)count; }]`
+* `[[theBlock(^{ ... }) should] change:^{ return (NSInteger)count; } by:+1]`
+* `[[theBlock(^{ ... }) should] change:^{ return (NSInteger)count; } by:-1]`
+
+Example:
+
+```objective-c
+	[[theBlock(^{
+	    [array addObject:@"foo"];
+	}) should] change:^{ return (NSInteger)[array count]; } by:+1];
+  
+	[[theBlock(^{
+	    [array addObject:@"bar"];
+	    [array removeObject:@"foo"];
+	}) shouldNot] change:^{ return (NSInteger)[array count]; }];
+
+	[[theBlock(^{
+	    [array removeObject:@"bar"];
+	}) should] change:^{ return (NSInteger)[array count]; } by:-1];
+```
+
 ### Expectations: Object Testing
 
 * `[[subject should] beKindOfClass:(Class)aClass]`
