@@ -2,7 +2,7 @@ This Kiwi Wiki is the source for official documentation on Kiwi.
 
 Kiwi 2.0 is the version of Kiwi in development.Kiwi 1.0 is the legacy version of Kiwi and is no longer updated (but it works!).
 
-* [Getting Started](https://github.com/allending/Kiwi/wiki/Getting-Started-with-Kiwi-2.0) walks you through getting and using Kiwi in an actual project
+* The [Getting Started](https://github.com/allending/Kiwi/wiki/Getting-Started-with-Kiwi-2.0) guide walks you through getting and using Kiwi in an actual project
 
 ## Kiwi 2.0
 * [[Getting Started with Kiwi 2.0]]
