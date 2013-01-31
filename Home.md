@@ -1,7 +1,7 @@
 This Kiwi Wiki is the source for official documentation on Kiwi.
 
 ## Kiwi 2.0
-* [Installation](https://github.com/allending/Kiwi/wiki/Kiwi-2.0-Installation)
+* [Getting Started](https://github.com/allending/Kiwi/wiki/Kiwi-2.0-Installation)
 
 ## Kiwi 1.0
 
