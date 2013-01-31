@@ -5,16 +5,16 @@ This Kiwi Wiki is the source for official documentation on Kiwi.
 
 ## Kiwi 1.0
 
-### Spec Structure & Syntax
-* [[Specs]]
-* [[Expectations]]
-* [[Mocks and Stubs]]
-* [[Asynchronous Testing]]
-
 ### Installation
 * [Guide: Up and Running with Kiwi](https://github.com/allending/Kiwi/wiki/Guide:-Up-and-Running-with-Kiwi)
 * [Guide: Up and Running with Kiwi using CocoaPods](https://github.com/allending/Kiwi/wiki/Up-and-Running-with-CocoaPods)
 * [Guide: Up and Running with Kiwi for Mac](https://github.com/allending/Kiwi/wiki/Up-and-Running-with-Kiwi-for-Mac)
+
+### Reference
+* [[Specs]]
+* [[Expectations]]
+* [[Mocks and Stubs]]
+* [[Asynchronous Testing]]
 
 ### More
 * [Kiwi FAQ] (https://github.com/allending/Kiwi/wiki/Kiwi-FAQ)
