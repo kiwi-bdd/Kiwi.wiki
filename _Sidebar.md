@@ -1,5 +1,2 @@
 ### Kiwi 2.0
-[Installation](https://github.com/allending/Kiwi/wiki/Kiwi-2.0-Installation)
-
-### Kiwi 1.0
-[[Specs]]
+[Getting Started](https://github.com/allending/Kiwi/wiki/Getting-Started-with-Kiwi-2.0)
