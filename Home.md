@@ -1,8 +1,6 @@
 # Kiwi Docs
 This Kiwi Wiki is the official documentation for the Kiwi project.
 
-[[_TOC_]]
-
 ### Spec Structure & Syntax
 * [[Specs]]
 * [[Expectations]]
