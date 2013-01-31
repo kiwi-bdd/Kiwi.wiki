@@ -1,6 +1,14 @@
-# WORK IN PROGRESS
+## \*\*Work In Progress\*\*
 
-# Installing Kiwi 2.0.x with Cocoapods (Xcode 4.5.2+)
+## Step 0: Cocoapods
+
+## Step 1: Add Kiwi to Project
+
+## Step 2: Install Pods
+
+## Step 3: Add a Spec
+
+
 
 Getting Kiwi up and running with CocoaPods is easy.  If you have a project that doesn't already have a Unit Test target, there are a few things you have to do to your project after adding Kiwi to the Podspec file.
 
