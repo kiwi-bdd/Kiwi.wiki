@@ -1,5 +1,9 @@
-# Kiwi Docs
-This Kiwi Wiki is the official documentation for the Kiwi project.
+This Kiwi Wiki is the source for official documentation on Kiwi.
+
+## Kiwi 2.0
+* [Installation](https://github.com/allending/Kiwi/wiki/Kiwi-2.0-Installation)
+
+## Kiwi 1.0
 
 ### Spec Structure & Syntax
 * [[Specs]]
@@ -8,7 +12,6 @@ This Kiwi Wiki is the official documentation for the Kiwi project.
 * [[Asynchronous Testing]]
 
 ### Installation
-* [Kiwi 2.0.x Installation](https://github.com/allending/Kiwi/wiki/Kiwi-2.0.x-Installation)
 * [Guide: Up and Running with Kiwi](https://github.com/allending/Kiwi/wiki/Guide:-Up-and-Running-with-Kiwi)
 * [Guide: Up and Running with Kiwi using CocoaPods](https://github.com/allending/Kiwi/wiki/Up-and-Running-with-CocoaPods)
 * [Guide: Up and Running with Kiwi for Mac](https://github.com/allending/Kiwi/wiki/Up-and-Running-with-Kiwi-for-Mac)
