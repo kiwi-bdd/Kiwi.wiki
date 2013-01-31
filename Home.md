@@ -5,7 +5,7 @@ Kiwi 2.0 is the version of Kiwi in development.Kiwi 1.0 is the legacy version of
 * [Getting Started](https://github.com/allending/Kiwi/wiki/Getting-Started-with-Kiwi-2.0) walks you through getting and using Kiwi in an actual project
 
 ## Kiwi 2.0
-* [Getting Started](https://github.com/allending/Kiwi/wiki/Getting-Started-with-Kiwi-2.0)
+* [[Getting Started with Kiwi 2.0]]
 
 ## Kiwi 1.0
 
