@@ -1,5 +1,9 @@
 ## \*\*Work In Progress\*\*
 
+This guide is the starting point for the beginner (or rusty vet) Kiwi user in learning how to get, configure, and use Kiwi 2.0 in their iOS projects. By the end of the guide, you will be familiar with the magic of [Cocoapods](http://cocoapods.org) for dependency management, setting up an Xcode project with test support, and writing simple Kiwi specs.
+
+This guide is written for Xcode 4.5 and iOS 5 and above.
+
 ## Step 0: Cocoapods
 
 ## Step 1: Add Kiwi to Project
