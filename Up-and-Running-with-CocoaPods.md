@@ -24,7 +24,7 @@
 
 - Open the newly created Xcode Workspace file.
 
-- Edit the scheme for your primary target (e.g. MyProject) (Product > Scheme > Edit Scheme). Add the `KiwiUnitTest` target to the Tests tab (so you can do ⌘-U)
+- Edit the scheme for your primary target (e.g. MyProject) (Product > Scheme > Edit Scheme). Choose `Test` in the sidebar and click the `+` button and add the `KiwiUnitTest` target (so you can do ⌘-U).
 
 - Add the path to the Main Target's executable to the Bundle Loader build setting in the KiwiUnitTest Target : e.g. `$(BUILT_PRODUCTS_DIR)/MyProject.app/MyProject`
 
