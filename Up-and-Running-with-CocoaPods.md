@@ -1,10 +1,16 @@
 # Installing Kiwi with Cocoapods
 
-Getting Kiwi up and running with CocoaPods is easy.  If you have a project that doesn't already have a Unit Test target, there are a few things you have to do to your project after adding Kiwi to the Podspec file.
+## 1. Installing Cocoapods
 
-- Install CocoaPods.  See [http://cocoapods.org](http://cocoapods.org)
+- Follow the directions on [CocoaPods' website](http://cocoapods.org). 
 
-- In Xcode 4, add a Unit Test target named "KiwiUnitTest" to the application project (Add Target / Cocoa Touch Unit Test Bundle).
+##  2a. Adding Kiwi to an Existing Project without a Unit Test Target
+
+- In Xcode, add a Unit Test target to the application project (File > New > Target > Cocoa Touch Unit Testing Bundle). Name it `KiwiUnitTest`
+
+- Close Xcode and use the terminal to navigate to your project's directory.
+
+- If you don't have one already, make a new file called `Podfile` with no extension: `touch Podfile`
 
 - Add the Kiwi reference to the Podfile:
 ```
@@ -18,15 +24,42 @@ Getting Kiwi up and running with CocoaPods is easy.  If you have a project that 
 
 - Open the newly created Xcode Workspace file.
 
-- Edit the scheme for your primary target (eg. MyProject), add the KiwiUnitTest target to the Tests tab (so you can do cmd-U)
+- Edit the scheme for your primary target (e.g. MyProject). Add the `KiwiUnitTest` target to the Tests tab (so you can do ⌘-U)
 
-- Add the path to the Main Target's executable to the Bundle Loader build setting in the KiwiUnitTest Target : eg. `$(BUILT_PRODUCTS_DIR)/MyProject.app/MyProject`
+- Add the path to the Main Target's executable to the Bundle Loader build setting in the KiwiUnitTest Target : e.g. `$(BUILT_PRODUCTS_DIR)/MyProject.app/MyProject`
 
 - Write some test classes, adding them to the KiwiUnitTest target.
 
-- Run the Tests (CMD-U or Product->Test).
+- Run the Tests (⌘-U or Product > Test).
 
+## 2b. Adding Kiwi to an Existing Project with a Unit Test Target
 
+- Close Xcode and use the terminal to navigate to your project's directory.
+- If you don't have one already, make a new file called `Podfile` with no extension: `touch Podfile`
+- Add the Kiwi reference to the Podfile (Replace `KiwiUnitTest` with your Unit Test Target's name).
 
-***
-If you created the Unit Test target when you created the project in Xcode, the Xcode template will already have the BundleLoader value set, as well as the test target added to the Schema.
+```
+    platform :ios
+    target :KiwiUnitTest, :exclusive => true do
+        pod 'Kiwi'
+    end
+```
+- Run `pod install` from the command line.
+- Open the Xcode Workspace file and run your tests with ⌘-U
+
+## 2c. Adding Kiwi to a New Project
+
+- In Xcode, create a new Project (⌘-Shift-N). 
+- Check the `Include Unit Tests` option.
+- Close Xcode and use the terminal to navigate to your project's directory.
+- Make a new file called `Podfile` with no extension: `touch Podfile`
+- Add the Kiwi reference to the Podfile (Replace `KiwiUnitTest` with your Unit Test Target's name).
+
+```
+    platform :ios
+    target :KiwiUnitTest, :exclusive => true do
+        pod 'Kiwi'
+    end
+```
+- Run `pod install` from the command line.
+- Open the newly created Xcode Workspace file and run your tests with ⌘-U
