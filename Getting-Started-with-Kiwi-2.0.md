@@ -40,11 +40,11 @@ Remember the name of your Unit Test Target (e.g. **AmazingAppTests**) before mov
 ## Step 1: Create/Update Podfile and Install Pods
 #### *<font color="#5674b9">You definitely need to do this</font>*
 Open terminal, and goto the directory where your project's xcodeproj file is.
-Edit (or create) Podfile to indicate library dependencies
+Edit (or create) Podfile to indicate library dependencies. Use the target name you created in previous step (e.g., AmazingAppTests)
 
 ```
 platform :ios
-target :KiwiUnitTest, :exclusive => true do
+target :AmazingAppTests, :exclusive => true do
    pod 'Kiwi'
 end
 ```
