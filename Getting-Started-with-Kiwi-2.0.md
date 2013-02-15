@@ -19,6 +19,8 @@ $ pod setup
 
 That's it. CocoaPods is ready to go, you can now add Kiwi and over a thousand other libraries to your project.
 
+If you have fresh new OC X Lion, with fresh new Xcode installation from AppStore, you might need to install Xcode command line tools. To do so, open Xcode, Xcode > Preferences will open a dialog "Downloads", on the Component tab, there it is.
+ 
 ## Step 0: Setting Up a Unit Test Target
 #### *<font color="#5674b9">You might need to do this too</font>*
 
@@ -37,7 +39,23 @@ Remember the name of your Unit Test Target (e.g. **AmazingAppTests**) before mov
 
 ## Step 1: Create/Update Podfile and Install Pods
 #### *<font color="#5674b9">You definitely need to do this</font>*
+Open terminal, and goto the directory where your project's xcodeproj file is.
+Edit (or create) Podfile to indicate library dependencies
 
+```
+platform :ios
+target :KiwiUnitTest, :exclusive => true do
+   pod 'Kiwi'
+end
+```
+After saving the Podfile, following command will download the libraries and configure your project.
+
+```
+$ pod insall
+``` 
+
+Done. From now on, always open your project with .xcworkspace instead of .xcodeproj. Close your Xcode and open .xcworkspace to continue. 
+ 
 ## Step 3: Test Target Configuration
 #### *<font color="#5674b9">You will try this and make a mistake the first time - read carefully</font>*
 
