@@ -29,7 +29,7 @@ If you checked "Add Unit Tests" in the project wizard when creating your project
 If not, we need to add a Unit Test Target to the project.
 
 1. Select the project in the project navigator
-2. Select the menu `File -> New -> Target...` which causes the new target wizard to show up. From there selected `Other -> Cocoa Touch Unit Testing Bundle`.
+2. Select the menu `File -> New -> Target...` which causes the new target wizard to show up. From there select `Other -> Cocoa Touch Unit Testing Bundle`.
 3. Give your Unit Test Target an appropriate name e.g. **AmazingAppTests**. Make sure the **Project** setting accurately reflects the project you want to test and click Finish.
 4. The Unit Test Target should now be in your project.
 
