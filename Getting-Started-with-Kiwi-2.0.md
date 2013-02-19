@@ -51,7 +51,7 @@ end
 After saving the Podfile, following command will download the libraries and configure your project.
 
 ```
-$ pod insall
+$ pod install
 ``` 
 
 Done. From now on, always open your project with .xcworkspace instead of .xcodeproj. Close your Xcode and open .xcworkspace to continue. 
