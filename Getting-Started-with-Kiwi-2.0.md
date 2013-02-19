@@ -19,7 +19,7 @@ $ pod setup
 
 That's it. CocoaPods is ready to go, you can now add Kiwi and over a thousand other libraries to your project.
 
-If you have fresh new OC X Lion, with fresh new Xcode installation from AppStore, you might need to install Xcode command line tools. To do so, open Xcode, Xcode > Preferences will open a dialog "Downloads", on the Component tab, there it is.
+If you have fresh new OSX Lion, with fresh new Xcode installation from AppStore, you might need to install Xcode command line tools. To do so, open Xcode, Xcode > Preferences will open a dialog "Downloads", on the Component tab, there it is.
  
 ## Step 0: Setting Up a Unit Test Target
 #### *<font color="#5674b9">You might need to do this too</font>*
