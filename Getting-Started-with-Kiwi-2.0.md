@@ -5,11 +5,11 @@ This guide is the starting point for the beginner (or rusty) Kiwi user in learni
 This guide is written for Xcode 4.5 and iOS 5 and above.
 
 ## Step -1: CocoaPods
-#### *<font color="#5674b9">You might need this</font>*
+> ###### *<font color="#5674b9">You might need this</font>*
 
-If you already have [CocoaPods](http://cocoapods.org) installed, <u>skip this step</u>.
+If you already have [CocoaPods](http://cocoapods.org) installed, [skip this step][step0]</u>.
 
-In modern iOS development, you inevitably end up using open source libraries (e.g. [AFNetworking](https://github.com/AFNetworking/AFNetworking)) in your projects. This results in additional complexity in the form of library configuration, dependency and version management. CocoaPods helps make this complexity less painful to manage. CocoaPods has momentum behind it as the preferred library management tool of the community, and Kiwi uses CocoaPods as its official installation method.
+In modern iOS development, you inevitably end up using open source libraries (e.g. [AFNetworking](https://github.com/AFNetworking/AFNetworking)) in your projects. This results in additional complexity with regards to library management. CocoaPods helps make this complexity less painful to manage. CocoaPods has momentum behind it as the preferred library management tool of the community, and Kiwi uses CocoaPods as its official installation method.
 
 Install CocoaPods:
 ```
@@ -24,8 +24,8 @@ Finally, we need to make sure Xcode tools are usable from the command line. Open
 Preferences -> Downloads -> Components -> Command Line Tools
 ```
 
-## Step 0: Setting Up a Unit Test Target
-#### *<font color="#5674b9">You might need to do this too</font>*
+[step0] ## Step 0: Setting Up a Unit Test Target
+> ###### *<font color="#5674b9">You might need to do this too</font>*
 
 If your project already has a Unit Test Target, <u>skip this step</u>.
 
@@ -46,7 +46,8 @@ File -> New -> Target... -> Other -> Cocoa Touch Unit Testing Bundle
 Remember the name of your Unit Test Target (`AmazingAppTests` above) before moving on.
 
 ## Step 1: Create/Update Podfile and Install Pods
-#### *<font color="#5674b9">You definitely need to do this</font>*
+> ###### *<font color="#5674b9">You definitely need to do this</font>*
+
 The next step is creating or updating the `Podfile` for your project. It describes what libraries CocoaPods will be managing for you. To get Kiwi installed, we will add an entry for Kiwi in the file.
 
 Before moving on, **close** Xcode. You'll be reopening the project later.
@@ -82,7 +83,7 @@ $ open myproject.xcworkspace
 ```
  
 ## Step 3: Test Target Configuration
-#### *<font color="#5674b9">You will try this and make a mistake the first time - read carefully</font>*
+> ###### *<font color="#5674b9">You will try this and make a mistake the first time - read carefully</font>*
 
 ## Step 4: Write a Spec
 
