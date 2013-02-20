@@ -1,59 +1,50 @@
-## \*\*Work In Progress\*\*
+This guide is the starting point for learning how to use Kiwi in iOS projects. By the end of the guide, you will be familiar with using CocoaPods and setting up an Xcode project with Kiwi specs. This is still a **work in progress**. For feedback and suggestions, email allen@lentor.io.
 
-This guide is the starting point for the beginner (or rusty) Kiwi user in learning how to use Kiwi in their iOS projects. By the end of the guide, you will be familiar with using CocoaPods and setting up an Xcode project with Kiwi specs.
+Requirements:
 
-This guide is written for Xcode 4.5 and iOS 5 and above.
+Xcode | iOS
+------|----
+4.5+ | 5.0+
 
 ## Step -1: CocoaPods
-> ###### *<font color="#5674b9">You might need this</font>*
+> If you already have [CocoaPods](http://cocoapods.org) installed, **skip this step**.
+>
+> In modern iOS development, you inevitably end up using open source libraries (e.g. [AFNetworking](https://github.com/AFNetworking/AFNetworking)) in your projects. This results in additional complexity in library management. CocoaPods makes this less painful and is the preferred library management tool for iOS.
 
-If you already have [CocoaPods](http://cocoapods.org) installed, skip this step</u>.
-
-In modern iOS development, you inevitably end up using open source libraries (e.g. [AFNetworking](https://github.com/AFNetworking/AFNetworking)) in your projects. This results in additional complexity with regards to library management. CocoaPods helps make this complexity less painful to manage. CocoaPods has momentum behind it as the preferred library management tool of the community, and Kiwi uses CocoaPods as its official installation method.
-
-Install CocoaPods:
+1. Install CocoaPods:
 ```
 $ [sudo] gem install cocoapods
 $ pod setup
 ```
 
-That's it. CocoaPods is ready to go.
-
-Finally, we need to make sure Xcode tools are usable from the command line. Open up Xcode and install or make sure Command Line Tools are installed.
+2. Finally, we need to make sure Xcode tools are usable from the command line. Open up Xcode and install or make sure Command Line Tools are installed:
 ```
-Preferences -> Downloads -> Components -> Command Line Tools
+Preferences -> Downloads -> Components -> Command Line Tools -> Install
 ```
 
 ## Step 0: Setting Up a Unit Test Target
-> ###### *<font color="#5674b9">You might need to do this too</font>*
+> If your project already has a Unit Test Target, **skip this step**.
+>
+> Before adding Kiwi to your project, you need a Unit Test Target that is run by Xcode during testing. If you checked "Add Unit Tests" in the project wizard when creating your project or subsequently added a Unit Test Target to your project, then everything should be good to go.
 
-If your project already has a Unit Test Target, <u>skip this step</u>.
+Select the project in the Project Navigator and observe the targets of the project. If there is already a Unit Test Target, **skip this step**. Otherwise, we need to add one.
 
-Before adding Kiwi to your project, you need a Unit Test Target that is run by Xcode during testing. If you checked `Add Unit Tests` in the project wizard when creating your project or subsequently added a Unit Test Target to your project, then everything should be good to go.
-
-Click on your project in the Project Navigator and looking at the Targets of the project. If you see a Unit Test Target, <u>skip this step</u>.
-
-If not, we need to add a Unit Test Target to the project.
-
-1. Select the project in the project navigator
-2. Select the menu
+1. Select the project in the Project Navigator.
+2. Add a "Cocoa Touch Unit Testing Bundle" to the project:
 ```
 File -> New -> Target... -> Other -> Cocoa Touch Unit Testing Bundle
 ```
-3. Give your Unit Test Target an appropriate name e.g. `AmazingAppTests`. Make sure the `Project` setting accurately reflects the project you want to test and click Finish.
+3. Give your Unit Test Target an appropriate name (e.g. "AmazingAppTests"). Make sure the "Project" setting accurately reflects the project you want to test and click "Finish".
 4. The Unit Test Target should now be in your project.
 
-Remember the name of your Unit Test Target (`AmazingAppTests` above) before moving on.
+Remember the name of your Unit Test Target ("AmazingAppTests" above) before moving on.
 
-## Step 1: Create/Update Podfile and Install Pods
-> ###### *<font color="#5674b9">You definitely need to do this</font>*
+## Step 1: Installing Pods
+> The next step is creating or updating the `Podfile` for your project. It describes what libraries CocoaPods will be managing for you. To get Kiwi installed, we will add an entry for Kiwi in the file.
+>
 
-The next step is creating or updating the `Podfile` for your project. It describes what libraries CocoaPods will be managing for you. To get Kiwi installed, we will add an entry for Kiwi in the file.
-
-Before moving on, **close** Xcode. You'll be reopening the project later.
-
-Create a new file named `Podfile` in your project directory (the same directory that contains the `.xcodeproj` file), or edit it if it already exists. Adapt the `Podfile` to look like below. Make sure to use the target name you created in previous step (e.g. `AmazingAppTests`).
-
+1. First, **close** Xcode. You'll be reopening the project later.
+2. Create a new file named `Podfile` in the directory that contains the your `.xcodeproj` file, or edit it if it already exists. Adapt the `Podfile` to look like below. Make sure to use the target name you created in previous step.
 ```
 # Podfile
 
@@ -70,21 +61,30 @@ target :AmazingAppTests, :exclusive => true do
 end
 ```
 
-Save the `Podfile`, and run the following command. CocoaPods will then download and configure the required libraries for your project.
-
+3. Install your project's pods. CocoaPods will then download and configure the required libraries for your project:
 ```
 $ pod install
 ```
 
-Check out the advice CocoaPods gives you and heed it. Henceforth, you shall use the `.xcworkspace` file to work on your project.
-
+4. Heed the advice CocoaPods provides you. Henceforth, you shall use the `.xcworkspace` file to work on your project:
 ```
 $ open myproject.xcworkspace
 ```
- 
-## Step 3: Test Target Configuration
-> ###### *<font color="#5674b9">You will try this and make a mistake the first time - read carefully</font>*
 
-## Step 4: Write a Spec
+## Step 2: Test Target Configuration
+> We need to make sure your Unit Test Target is configured correctly post-Pod installation.
 
-## Step 5: Venture Forth
+## Step 3: Write a Spec
+
+## Step 4: Venture Forth
+
+## Credits
+Making a guide is tough work. The following people made it less tough.
+- dimsumthinking
+- frosty
+- jeffremer
+- jonah-carbonfive
+- MaxGabriel
+- mneorr
+- shepting
+- sojinkim
