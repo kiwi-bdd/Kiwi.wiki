@@ -27,9 +27,11 @@ Preferences -> Downloads -> Components -> Command Line Tools
 ## Step 0: Setting Up a Unit Test Target
 #### *<font color="#5674b9">You might need to do this too</font>*
 
-Before adding Kiwi to your project (you do have one don't you?), lets make sure it has a Unit Test Target. This is a target that is run by Xcode when you use test your product.
+If your project already has a Unit Test Target, <u>skip this step</u>.
 
-If you checked `Add Unit Tests` in the project wizard when creating your project or subsequently added a Unit Test Target to your project, then everything should be good to go. You can verify this by clicking on the project in the Project Navigator and looking at the Targets of the project. In addition to the Application Target, there should be a Unit Test Target. If this is so, <u>move on to the next step</u>.
+Before adding Kiwi to your project (you do have one don't you?), lets make sure it has a Unit Test Target. This is a target that is run by Xcode when you use test your product. If you checked `Add Unit Tests` in the project wizard when creating your project or subsequently added a Unit Test Target to your project, then everything should be good to go.
+
+Click on your project in the Project Navigator and looking at the Targets of the project. If you see a Unit Test Target, <u>skip this step</u>.
 
 If not, we need to add a Unit Test Target to the project.
 
