@@ -7,7 +7,7 @@ This guide is written for Xcode 4.5 and iOS 5 and above.
 ## Step -1: CocoaPods
 > ###### *<font color="#5674b9">You might need this</font>*
 
-If you already have [CocoaPods](http://cocoapods.org) installed, [skip this step][step0]</u>.
+If you already have [CocoaPods](http://cocoapods.org) installed, skip this step</u>.
 
 In modern iOS development, you inevitably end up using open source libraries (e.g. [AFNetworking](https://github.com/AFNetworking/AFNetworking)) in your projects. This results in additional complexity with regards to library management. CocoaPods helps make this complexity less painful to manage. CocoaPods has momentum behind it as the preferred library management tool of the community, and Kiwi uses CocoaPods as its official installation method.
 
