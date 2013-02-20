@@ -40,7 +40,7 @@ File -> New -> Target... -> Other -> Cocoa Touch Unit Testing Bundle
 Remember the name of your Unit Test Target ("AmazingAppTests" above) before moving on.
 
 ## Step 1: Installing Pods
-> The next step is creating or updating the `Podfile` for your project. It describes what libraries CocoaPods will be managing for you. To get Kiwi installed, we will add an entry for Kiwi in the file.
+> The next step is creating or updating the Podfile for your project. It describes what libraries CocoaPods will be managing for you. To get Kiwi installed, we will add an entry for Kiwi in the file.
 >
 
 1. First, **close** Xcode. You'll be reopening the project later.
