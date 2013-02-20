@@ -24,7 +24,7 @@ Finally, we need to make sure Xcode tools are usable from the command line. Open
 Preferences -> Downloads -> Components -> Command Line Tools
 ```
 
-[step0] ## Step 0: Setting Up a Unit Test Target
+## Step 0: Setting Up a Unit Test Target
 > ###### *<font color="#5674b9">You might need to do this too</font>*
 
 If your project already has a Unit Test Target, <u>skip this step</u>.
