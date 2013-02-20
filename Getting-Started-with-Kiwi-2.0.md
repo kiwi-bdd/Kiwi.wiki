@@ -45,7 +45,7 @@ Remember the name of your Unit Test Target (`AmazingAppTests` above) before movi
 
 ## Step 1: Create/Update Podfile and Install Pods
 #### *<font color="#5674b9">You definitely need to do this</font>*
-The next step is creating or updating the `Podfile` for your project. The `Podfile` describes what libraries CocoaPods will be managing for you. To get Kiwi installed, we will add an entry for Kiwi in the file.
+The next step is creating or updating the `Podfile` for your project. It describes what libraries CocoaPods will be managing for you. To get Kiwi installed, we will add an entry for Kiwi in the file.
 
 Before moving on, **close** Xcode. You'll be reopening the project later.
 
