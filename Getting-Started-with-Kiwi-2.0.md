@@ -48,7 +48,7 @@ Remember the name of your Unit Test Target ("AmazingAppTests" above) before movi
 >
 
 1. First, **close** Xcode. You'll be reopening the project later.
-2. Create a new file named `Podfile` in the directory that contains the your `.xcodeproj` file, or edit it if it already exists. Adapt the `Podfile` to look like below. Make sure to use the target name you created in previous step.
+2. Create a new file named `Podfile` in the directory that contains the your `.xcodeproj` file, or edit it if it already exists. Adapt the `Podfile` to look like below. Make sure to use the target name from the previous step.
 ```
 # Podfile
 
