@@ -29,6 +29,10 @@ Preferences -> Downloads -> Components -> Command Line Tools -> Install
 
 Select the project in the Project Navigator and observe the targets of the project. If there is already a Unit Test Target, **skip this step**. Otherwise, we need to add one.
 
+| A. Target already exists | B. Add a Target |
+|--------------------------|-----------------|
+|![getting-started-with-2 0-targetexists](https://f.cloud.github.com/assets/73557/175099/fa44efc0-7b38-11e2-8afa-e43f2c8c1c4a.png)|![getting-started-with-2 0-addingtarget](https://f.cloud.github.com/assets/73557/175125/7211e584-7b3a-11e2-9f4d-ac152effd4a1.png)|
+
 1. Select the project in the Project Navigator.
 2. Add a "Cocoa Touch Unit Testing Bundle" to the project:
 ```
