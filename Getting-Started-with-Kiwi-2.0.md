@@ -78,6 +78,39 @@ $ open myproject.xcworkspace
 ## Step 2: Test Target Configuration
 > We need to make sure your Unit Test Target is configured correctly post-Pod installation.
 
+Your test folder on the project navigator will contain auto-generated .h and .m files. Delete the header file. Open the .m file, and replace the content with something like this ..  to test your luck. 
+
+```
+#import "MyAmazingAppBrain.h"
+#import "Kiwi.h"
+
+SPEC_BEGIN(Test)
+
+describe(@"test", ^{
+
+    it(@"should", ^{
+        MyAmazingAppBrain *testme = [[MyAmazingAppBrain alloc] init];
+        [[theValue(3) should] equal:theValue([testme getNumber])];
+    });
+});
+
+SPEC_END
+```
+
+Run your test by hitting Product > Test. 
+If you get output something like this, congratulation! Start writing real test cases :) 
+```
+Executed 1 test, with 0 failures (0 unexpected) in 0.029 (0.031) seconds
+```
+
+If Product > 'Test' is deactivated, you might need to work on scheme. 
+If you got linking errors when executing your tests, probably you might need to configure build options for your test target. 
+```
+Bundle Loader : $(BUILT_PRODUCTS_DIR)/MyAmazingApp.app/MyAmazingApp
+User Header Search Paths : $(SOURCE_ROOT)/Frameworks/Kiwi/Kiwi
+```
+
+    
 ## Step 3: Write a Spec
 
 ## Step 4: Venture Forth
