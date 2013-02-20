@@ -1,4 +1,4 @@
-This guide is the starting point for learning how to use Kiwi in iOS projects. By the end of the guide, you will be familiar with using CocoaPods and setting up an Xcode project with Kiwi specs. This is still a **work in progress**. For feedback and suggestions, email allen@lentor.io.
+This guide is the starting point for learning how to use Kiwi in iOS projects. By the end of the guide, you will be familiar with using CocoaPods and setting up an Xcode project with Kiwi specs. This is still a **work in progress**.
 
 Requirements:
 
@@ -82,7 +82,9 @@ $ open myproject.xcworkspace
 
 ## Step 4: Venture Forth
 
-## Credits
+## Feedback
+For feedback, email allen@lentor.io.
+
 Making a guide is tough work. The following people made it less tough.
 - dimsumthinking
 - frosty
