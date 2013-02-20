@@ -29,7 +29,7 @@ Preferences -> Downloads -> Components -> Command Line Tools
 
 If your project already has a Unit Test Target, <u>skip this step</u>.
 
-Before adding Kiwi to your project (you do have one don't you?), lets make sure it has a Unit Test Target. This is a target that is run by Xcode when you use test your product. If you checked `Add Unit Tests` in the project wizard when creating your project or subsequently added a Unit Test Target to your project, then everything should be good to go.
+Before adding Kiwi to your project, you need a Unit Test Target that is run by Xcode during testing. If you checked `Add Unit Tests` in the project wizard when creating your project or subsequently added a Unit Test Target to your project, then everything should be good to go.
 
 Click on your project in the Project Navigator and looking at the Targets of the project. If you see a Unit Test Target, <u>skip this step</u>.
 
