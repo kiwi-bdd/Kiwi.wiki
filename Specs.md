@@ -47,12 +47,12 @@
             });
 
             specify(^{
-                [variable shouldNotBeNil]
+                [variable shouldNotBeNil];
             });
     
             context(@"inner context", ^{
                 it(@"does another thing", ^{
-                })
+                });
     
                 pending(@"something unimplemented", ^{
                 });
