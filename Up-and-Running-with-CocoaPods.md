@@ -8,7 +8,7 @@
 
 - In Xcode, add a Unit Test target to the application project (File > New > Target > Cocoa Touch Unit Testing Bundle). Name it `KiwiUnitTest`
 
-- Close Xcode and use the terminal to navigate to your project's directory.
+- Close your Xcode project and use the terminal to navigate to your project's directory.
 
 - If you don't have one already, make a new file called `Podfile` with no extension: `touch Podfile`
 
@@ -36,7 +36,7 @@
 
 ## 2b. Adding Kiwi to an Existing Project with a Unit Test Target
 
-- Close Xcode and use the terminal to navigate to your project's directory.
+- Close your Xcode Project and use the terminal to navigate to your project's directory.
 - If you don't have one already, make a new file called `Podfile` with no extension: `touch Podfile`
 - Add the Kiwi reference to the Podfile (Replace `KiwiUnitTest` with your Unit Test Target's name).
 
@@ -53,7 +53,7 @@
 
 - In Xcode, create a new Project (⌘-Shift-N). 
 - Check the `Include Unit Tests` option.
-- Close Xcode and use the terminal to navigate to your project's directory.
+- Close your Xcode Project and use the terminal to navigate to your project's directory.
 - Make a new file called `Podfile` with no extension: `touch Podfile`
 - Add the Kiwi reference to the Podfile (Replace `KiwiUnitTest` with your Unit Test Target's name).
 
