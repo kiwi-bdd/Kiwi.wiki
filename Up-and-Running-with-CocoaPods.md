@@ -24,15 +24,13 @@
 
 - Open the newly created Xcode Workspace file.
 
-- Edit the scheme for your primary target (e.g. MyProject) (Product > Scheme > Edit Scheme). Choose `Test` in the sidebar, then click the `+` button to add the `KiwiUnitTest` target (so you can do ⌘-U).
+- Edit the scheme for your primary target (e.g. MyProject) (Product > Scheme > Edit Scheme). Choose `Test` in the sidebar, then click the `+` button to add the `KiwiUnitTest` target. At this point, `⌘-U` should result Xcode executing the default (failing) test.
 
 - Under the `KiwiUnitTest` target, set the `Bundle Loader` Build Setting to the main target's executable, e.g. `$(BUILT_PRODUCTS_DIR)/MyProject.app/MyProject`
 
 - Under the `KiwiUnitTest` target, set the `Test Host` Build Setting to `$(BUNDLE_LOADER)`
 
 - Write some test classes, adding them to the KiwiUnitTest target.
-
-- Run the Tests (⌘-U or Product > Test).
 
 ## 2b. Adding Kiwi to an Existing Project with a Unit Test Target
 
