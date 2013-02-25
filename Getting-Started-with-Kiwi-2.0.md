@@ -1,8 +1,6 @@
 This is still a **work in progress**.
 
-This guide is the starting point for learning how to use Kiwi in iOS and OS X projects.
-
-The goal of this guide (and Kiwi!) is to set up a workspace where you are able to test your application code as simply as running or profiling your application would be.
+This guide is the starting point for learning how to use Kiwi in iOS and OS X projects. The goal of this guide (and Kiwi) is to set up a workspace where you are able to test your application code as simply as running or profiling your application would be.
 
 Requirements:
 
@@ -103,8 +101,23 @@ All the steps below refer to both "Debug" and "Release" configurations where rel
 > Also tricky.
 >
 > Lets revisit the goal of this whole endeavor - we want to set up our workspace so that we are able to test our application code with as little fuss as possible.  If you've performed the previous steps correctly, you should now have a building Unit Test Target with a set of tests that are run while testing. But how exactly do we get to this testing phase?
+>
+> Xcode uses something called a "Scheme" to figure out what targets to build and settings to use when building and running a product. Schemes can be added and configured in a multitude of fashions so we will focus here on the simplest case that can be adapted to most environments.
 
+1. Open the Scheme Management window:
+```
+Product -> Scheme -> Manage Schemes...
+```
+I'm going to be frank. I have no idea what you are going to see here - depending on the Create Your Own Adventure path you used to get here, there may be one or several schemes listed here. Luckily, we have a clear goal. We want to modify the scheme used to run our application to have a "Test" action that uses our Unit Test Target.
+2. Select the scheme that corresponds to the one you are using to run your application. If you do not understand the meaning of this, then select the scheme that is named the same as your project. If no such scheme exists, then ... guess. Really. And then email me.
+3. Edit the scheme:
+```
+Edit ...
+```
+4. Select the "Test" action on the left side pane.
+5. Ensure that your Unit Test Target is listed and checked in the "Tests" listing. Use the `+` button to add it here if it does not show up.
 
+Done and done!
 
 ## Step 4: Write a Spec
 
@@ -113,7 +126,7 @@ All the steps below refer to both "Debug" and "Release" configurations where rel
 ## Feedback
 For feedback, email allen@lentor.io.
 
-Making a guide is tough work. The following people made it less tough.
+Making a guide is tough work. The following people made it less tough:
 - dimsumthinking
 - frosty
 - jeffremer
