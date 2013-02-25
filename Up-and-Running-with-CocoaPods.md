@@ -24,7 +24,7 @@
 
 - Open the newly created Xcode Workspace file.
 
-- Edit the scheme for your primary target (e.g. MyProject) (Product > Scheme > Edit Scheme). Choose `Test` in the sidebar, then click the `+` button to add the `KiwiUnitTest` target. At this point, `⌘-U` should result Xcode executing the default (failing) test.
+- Edit the scheme for your primary target (e.g. MyProject) (Product > Scheme > Edit Scheme). Choose `Test` in the sidebar, then click the `+` button to add the `KiwiUnitTest` target. At this point, `⌘-U` should result in Xcode executing the default (failing) test.
 
 - Under the `KiwiUnitTest` target, set the `Bundle Loader` Build Setting to the main target's executable, e.g. `$(BUILT_PRODUCTS_DIR)/MyProject.app/MyProject`
 
