@@ -149,8 +149,7 @@ SPEC_END
 ```xml
 Product -> Test
 ```
-7. Let Xcode go through its machinations and at some point your tests should run.
-8. The tests should run and Xcode should report an error. Success! Xcode should also helpfully pop up the Issue Navigator (fourth tab in the left hand pane).
+7. Let Xcode go through its machinations and at some point your tests should run.After a short time, Xcode should report an error. Success! Xcode should also helpfully pop up the Issue Navigator (fourth tab in the left hand pane).
 9. Click on the single failure, which should open up the exact location of the problem in Xcode.
 10. Fix the error - if you need to ask how...
 11. Run the test again (step 6).
