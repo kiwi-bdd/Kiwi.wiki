@@ -26,7 +26,9 @@
 
 - Edit the scheme for your primary target (e.g. MyProject) (Product > Scheme > Edit Scheme). Choose `Test` in the sidebar, then click the `+` button to add the `KiwiUnitTest` target (so you can do ⌘-U).
 
-- Add the path to the Main Target's executable to the Bundle Loader build setting in the KiwiUnitTest Target : e.g. `$(BUILT_PRODUCTS_DIR)/MyProject.app/MyProject`
+- Under the `KiwiUnitTest` target, set the `Bundle Loader` Build Setting to the main target's executable, e.g. `$(BUILT_PRODUCTS_DIR)/MyProject.app/MyProject`
+
+- Under the `KiwiUnitTest` target, set the `Test Host` Build Setting to `$(BUNDLE_LOADER)`
 
 - Write some test classes, adding them to the KiwiUnitTest target.
 
