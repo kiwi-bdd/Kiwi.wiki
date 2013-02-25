@@ -102,7 +102,7 @@ All the steps below refer to both "Debug" and "Release" configurations where rel
 ## Step 3: Schemes
 > Also tricky.
 >
-> Lets revisit the goal of this whole endeavor - we want to set up our workspace so that we are able to test our application code with as little fuss as possible.  If you've performed the previous steps correctly, you should now have a building Unit Test Target with a set of tests that are run while testing. But how exactly do the tests get run?
+> Lets revisit the goal of this whole endeavor - we want to set up our workspace so that we are able to test our application code with as little fuss as possible.  If you've performed the previous steps correctly, you should now have a building Unit Test Target with a set of tests that are run while testing. But how exactly do we get to this testing phase?
 
 
 
