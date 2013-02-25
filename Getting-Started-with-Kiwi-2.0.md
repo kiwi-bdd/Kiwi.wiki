@@ -127,7 +127,7 @@ Done and done!
 New File... -> Cocoa Touch -> Objective-C test case class
 ```
 2. Name the class SampleSpec and select "Next".
-3. Make sure that only the Unit Test Target is checked and then select "Create".
+3. Make sure that only the Unit Test Target is checked and then select "Create". This makes it so that the code for the test only exists in the Unit Test Target and not your application.
 4. Delete the `.h` file that Xcode generated automatically. You can also move the `.m` file somewhere else as your heart desires.
 5. Open `.m` file and replace the contents with below:
 ```
