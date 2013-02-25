@@ -120,8 +120,46 @@ Edit ...
 Done and done!
 
 ## Step 4: Write a Spec
+> We can finally get down to the business of writings actual tests. This is the step you will repeat when writing tests for different parts of your application. We will create a trivial test case to make sure everything is set up correctly.
+
+1. Right click your project and add a new test case to the project:
+```
+New File... -> Cocoa Touch -> Objective-C test case class
+```
+2. Name the class SampleSpec and select "Next".
+3. Make sure that only the Unit Test Target is checked and then select "Create".
+4. Delete the `.h` file that Xcode generated automatically. You can also move the `.m` file somewhere else as your heart desires.
+5. Open `.m` file and replace the contents with below:
+```
+#import "Kiwi.h"
+
+SPEC_BEGIN(MathSpec)
+
+describe(@"Math", ^{
+    it(@"is pretty cool", ^{
+        NSUInteger a = 16;
+        NSUInteger b = 26;
+        [[theValue(a + b) should] equal:theValue(43)];
+    });
+});
+
+SPEC_END
+```
+6. Make sure the scheme you set up in Step 3 above is selected in the run bar. If applicable, it is recommended you select the simulator for now. Time to run tests. Press Cmd-U (the default hotkey) or:
+```
+Product -> Test
+```
+7. Let Xcode go through its machinations and at some point your tests should run.
+8. The tests should run and Xcode should report an error. Success! Xcode should also helpfully pop up the Issue Navigator (fourth tab in the left hand pane).
+9. Click on the single failure, which should open up the exact location of the problem in Xcode.
+10. Fix the error - if you need to ask how...
+11. Run the test again (step 6).
+12. The tests should run and Xcode should not report an error. Success!
+
+You've successfully set up your environment to run tests for your application. Repeat this step to add tests for any aspect of your application that you want to have good feelings about.
 
 ## Step 5: Venture Forth
+TBA
 
 ## Feedback
 For feedback, email allen@lentor.io.
