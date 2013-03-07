@@ -1,5 +1,3 @@
-This is still a **work in progress**.
-
 This guide is the starting point for learning how to use Kiwi in iOS and OS X projects. The goal of this guide (and Kiwi) is to set up a workspace where you are able to test your application code as simply as running or profiling your application would be.
 
 Requirements:
@@ -92,9 +90,9 @@ All the steps below refer to both "Debug" and "Release" configurations where rel
 3. Ensure that `Pods-<TargetName>.xcconfig` is being used for the Unit Test Target in all configurations. Once this is set, the Unit Test Target should be picking up configurations settings from the `xcconfig` file.
 4. Select the Unit Test Target and then select the "Build Settings" pane.
 5. Ensure that "Other Linker Flags" contains `-ObjC -framework SenTestingKit`. This (i) links the binary against SenTestingKit and (ii) ensures that Kiwi's symbols are not stripped from the binary when built because the linker thinks that they are unused by other code.
-6. Replace "MyProject" below with the **case-sensitive** name of your application project. This step specifies that the application executable will be used to load the unit test bundle when tests are run.
-  - **iOS**: Ensure that "Bundle Loader" is set to `$(BUILT_PRODUCTS_DIR)/MyProject.app/MyProject`. 
-  - **OS X**: Ensure that "Bundle Loader" is set to `$(BUILT_PRODUCTS_DIR)/MyProject.app/Contents/MacOS/MyProject`.
+6. Replace "MyProject" below with the **case-sensitive** name of your application project, and "ApplicationTargetName" with the **case-sensitive** name of your application target (by default, this is the same name as the application project). This step specifies that the application executable will be used to load the unit test bundle when tests are run.
+  - **iOS**: Ensure that "Bundle Loader" is set to `$(BUILT_PRODUCTS_DIR)/MyProject.app/ApplicationTargetName`. 
+  - **OS X**: Ensure that "Bundle Loader" is set to `$(BUILT_PRODUCTS_DIR)/MyProject.app/Contents/MacOS/ApplicationTargetName`.
 7. Ensure that "Test Host" is is set to `$(BUNDLE_LOADER)`. This specifies the executable that the unit tests will be injected into. We make it match the value of the "Bundle Loader" setting.
 
 ## Step 3: Schemes
