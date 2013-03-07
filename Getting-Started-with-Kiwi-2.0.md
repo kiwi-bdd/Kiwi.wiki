@@ -166,6 +166,7 @@ The Kiwi wiki will be expanded in the future with additional guides (feel free t
 For feedback, email allen@lentor.io.
 
 Making a guide is tough work. The following people made it less tough:
+- chrishulbert
 - dimsumthinking
 - frosty
 - jeffremer
