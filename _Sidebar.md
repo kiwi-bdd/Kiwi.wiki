@@ -1,2 +1,2 @@
-### Kiwi 2.0
+__Kiwi 2.0__
 [[Getting Started with Kiwi 2.0]]
