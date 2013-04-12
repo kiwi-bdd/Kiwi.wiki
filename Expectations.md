@@ -61,6 +61,15 @@ Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs)
 * `[[subject should] beZero]`
 * `[[subject should] beNonNil]`
 
+### Expectations: Regular-Expression Pattern Matching
+
+* `[[subject should] matchPattern:(NSString*)regexPattern]`
+
+```objective-c
+	[[@"ababab" should] matchPattern:@"(ab)+"];
+	[[@" foo " shouldNot] matchPattern:@"^foo$"];
+```
+
 ### Expectations: Count changes
 
 * `[[theBlock(^{ ... }) should] change:^{ return (NSInteger)count; }]`
