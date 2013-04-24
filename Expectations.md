@@ -63,8 +63,8 @@ Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs)
 
 ### Expectations: Regular-Expression Pattern Matching
 
-* `[[subject should] matchPattern:(NSString*)regexPattern]`
-* `[[subject should] matchPattern:(NSString*)regexPattern options:(NSRegularExpressionOptions)options]`
+* `[[subject should] matchPattern:(NSString*)pattern]`
+* `[[subject should] matchPattern:(NSString*)pattern options:(NSRegularExpressionOptions)options]`
 
 ```objective-c
 	[[@"ababab" should] matchPattern:@"(ab)+"];
