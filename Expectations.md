@@ -68,7 +68,7 @@ Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs)
 ```objective-c
 	[[@"ababab" should] matchPattern:@"(ab)+"];
 	[[@" foo " shouldNot] matchPattern:@"^foo$"];
-        [[@"abABab" should] matchPattern:@"(ab)+"] options:NSRegularExpressionCaseInsensitive];
+	[[@"abABab" should] matchPattern:@"(ab)+"] options:NSRegularExpressionCaseInsensitive];
 ```
 
 ### Expectations: Count changes
