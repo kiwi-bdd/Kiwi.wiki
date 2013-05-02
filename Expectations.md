@@ -73,6 +73,7 @@ Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs)
 	[[@"Hello, world!" should] containString:@"WORLD" options:NSCaseInsensitiveSearch];
 	[[@"Hello, world!" should] startWithString:@"Hello,"];
 	[[@"Hello, world!" should] endWithString:@"world!"];
+```
 
 ### Expectations: Regular-Expression Pattern Matching
 
