@@ -61,6 +61,19 @@ Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs)
 * `[[subject should] beZero]`
 * `[[subject should] beNonNil]`
 
+### Expectations: Substring Matching
+
+* `[[subject should] containString:(NSString*)substring]`
+* `[[subject should] containString:(NSString*)substring  options:(NSStringCompareOptions)options]`
+* `[[subject should] startWithString:(NSString*)prefix]`
+* `[[subject should] endWithString:(NSString*)suffix]`
+
+```objective-c
+	[[@"Hello, world!" should] containString:@"world"];
+	[[@"Hello, world!" should] containString:@"WORLD" options:NSCaseInsensitiveSearch];
+	[[@"Hello, world!" should] startWithString:@"Hello,"];
+	[[@"Hello, world!" should] endWithString:@"world!"];
+
 ### Expectations: Regular-Expression Pattern Matching
 
 * `[[subject should] matchPattern:(NSString*)pattern]`
