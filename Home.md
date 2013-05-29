@@ -7,6 +7,7 @@ Kiwi 1.0 is the legacy version of Kiwi and is no longer updated (but it works!).
 
 ## Kiwi 2.0
 * [[Getting Started with Kiwi 2.0]]
+* [[Setting Up Kiwi 2.x without CocoaPods]]
 
 ## Kiwi 1.0
 
