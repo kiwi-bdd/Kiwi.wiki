@@ -2,8 +2,10 @@ The recommended means of adding Kiwi to a project is to use the CocoaPods-based 
 
 ## Summary
 
+These are the steps:
+
 0. Create an Xcode project with a unit-test target, or add a unit-test target to an existing project.
-0. Download Kiwi
+0. Download Kiwi.
 0. Add the Kiwi project to the Xcode workspace.
 0. Add the Kiwi headers directory to **User Headers Search Path** of the test target.
 0. Add the **libKiwi.a** static library to the test target.
