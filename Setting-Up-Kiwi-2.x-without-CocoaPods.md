@@ -11,6 +11,8 @@ These are the steps:
 0. Add the **libKiwi.a** static library to the test target.
 0. Add the `-all_load` or `-force_load libKiwi.a` option to the **Other Linker Flags** of the test target.
 
+For more information about setting up a unit-test target, see Apple's [Xcode Unit Testing Guide](http://developer.apple.com/library/mac/#documentation/developertools/Conceptual/UnitTesting/02-Setting_Up_Unit_Tests_in_a_Project/setting_up.html).
+
 ## Detailed Instructions
 
 See [[Guide: Up and Running with Kiwi]] for details of setting up a test project and adding the Kiwi library.
