@@ -59,7 +59,6 @@ Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs)
 * `[[subject should] beYes]`
 * `[[subject should] beNo]`
 * `[[subject should] beZero]`
-* `[[subject should] beNonNil]`
 
 ### Expectations: Substring Matching
 
