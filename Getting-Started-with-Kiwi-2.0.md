@@ -122,7 +122,10 @@ Done and done!
 
 1. Right click your project and add a new test case to the project:
 ```xml
+# iOS
 New File... -> Cocoa Touch -> Objective-C test case class
+# OSX
+New File... -> Cocoa -> Objective-C test case class
 ```
 2. Name the class SampleSpec and select "Next".
 3. Make sure that only the Unit Test Target is checked and then select "Create". This makes it so that the code for the test only exists in the Unit Test Target and not your application.
