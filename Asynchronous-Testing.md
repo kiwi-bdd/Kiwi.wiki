@@ -10,13 +10,14 @@ This will block until the matcher is satisfied or it times out (default: 1s)
     context(@"Fetching service data", ^{
         it(@"should receive data within one second", ^{
 
+            __block NSString *fetchedData = nil;
+
             [[LRResty client] get:@"http://www.example.com" withBlock:^(LRRestyResponse* r) {
                 NSLog(@"That's it! %@", [r asString]);
                 fetchedData = [r asString];
             }];
 
             [[expectFutureValue(fetchedData) shouldEventually] beNonNil];
-
 
         });
 
