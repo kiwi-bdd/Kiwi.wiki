@@ -37,6 +37,8 @@ Creating Class mocks (NSObject Category):
 * `[SomeClass nullMock]`
 * `[SomeClass nullMockWithName:(NSString *)aName]`
 
+The above methods return mocks that are NSObjects. If you want to mock a specific class you have in mind, use the methods below.
+
 Creating Class mocks:
 
 * `[KWMock mockForClass:(Class)aClass]`
