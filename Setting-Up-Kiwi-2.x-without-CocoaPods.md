@@ -9,7 +9,7 @@ Below steps assume Kiwi has been downloaded and there is an existing project wit
 0. Add the Kiwi project to the Xcode workspace.
 0. Add the Kiwi headers directory to **User Headers Search Path** of the test target.
 0. Add the **libKiwi.a** static library to the test target.
-0. Add `-Objc` to the **Other Linker Flags** of the test target.[1]
+0. Add `-ObjC` to the **Other Linker Flags** of the test target.[1]
 
 See [[Guide: Up and Running with Kiwi]] for details of setting up a test project and adding the Kiwi library.
 
@@ -18,7 +18,7 @@ See [[Guide: Up and Running with Kiwi]] for details of setting up a test project
 0. Select *Project* > *Scheme* > *Kiwi-iOS* from Xcode menu bar and then build it (Cmd+b). Building might take a while since it will compile i386 and arm architectures. When it finishes a finder window will show a folder containing **Kiwi.framework**
 0. Drag and drop **Kiwi.framework** to somewhere in your project.
 0. Add **Kiwi.framework** to **Link Binary with Libraries** of your test target.
-0. Add `-Objc` the **Other Linker Flags** of the test target. [1]
+0. Add `-ObjC` the **Other Linker Flags** of the test target. [1]
 
 
 For more information about setting up a unit-test target, see Apple's [Xcode Unit Testing Guide](http://developer.apple.com/library/mac/#documentation/developertools/Conceptual/UnitTesting/02-Setting_Up_Unit_Tests_in_a_Project/setting_up.html).
