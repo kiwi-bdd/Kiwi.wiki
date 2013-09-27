@@ -64,6 +64,12 @@ platform :ios
 target :AmazingAppTests, :exclusive => true do
    pod 'Kiwi'
 end
+
+# If you're using Xcode 5 with a brand new project
+# (XCTest based instead of OCUnit based) use this instead:
+target :AmazingAppTests, :exclusive => true do
+   pod 'Kiwi/XCTest'
+end
 ```
 
 3. Install your project's pods. CocoaPods will then download and configure the required libraries for your project:
