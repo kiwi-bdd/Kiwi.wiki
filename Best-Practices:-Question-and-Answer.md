@@ -24,7 +24,7 @@
         
         for (NSString *attributeName in attributeNames) {
             NSString *newStringValue = @"Some cool string.";
-            NSString *settor = [NSString stringWithFormat:@"set%@:", attributeName];
+            NSString *settor = [NSString stringWithFormat:@"set%@:", [attributeName stringByReplacingCharactersInRange:NSMakeRange(0,1) withString:[[attributeName substringToIndex:1] capitalizedString]]];
             NSString *gettor = [NSString stringWithFormat:@"%@", attributeName];
             
             // http://stackoverflow.com/questions/7017281/performselector-may-cause-a-leak-because-its-selector-is-unknown
