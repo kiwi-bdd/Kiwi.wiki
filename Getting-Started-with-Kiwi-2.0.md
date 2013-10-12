@@ -52,7 +52,8 @@ The Unit Test Target should now be in your project. Remember the name of your Un
 # Podfile
 
 # Select the appropriate platform below
-platform :ios
+# Specify the minimum supported iOS version (or later) required by Kiwi
+platform :ios, '5.0'
 # platform :osx
 
 #
