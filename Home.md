@@ -14,7 +14,8 @@ Kiwi 1.0 is the legacy version of Kiwi and is no longer updated (but it works!).
 * [[Asynchronous Testing]]
 
 ### More
-* [Kiwi FAQ] (https://github.com/allending/Kiwi/wiki/Kiwi-FAQ)
+* [[Kiwi FAQ]]
+* [[Tutorials, How Tos and Approaches with Kiwi]]
 * [[Best Practices: Question and Answer]]
 * [Test Driving iOS Development with Kiwi - Daniel Steinberg](http://itunes.apple.com/us/book/test-driving-ios-development/id502345143?mt=11)
 
