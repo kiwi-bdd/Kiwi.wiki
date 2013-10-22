@@ -47,7 +47,7 @@
             });
 
             specify(^{
-                [variable shouldNotBeNil];
+                [[variable shouldNot] beNil];
             });
     
             context(@"inner context", ^{
