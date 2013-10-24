@@ -17,7 +17,7 @@ $ [sudo] gem install cocoapods
 $ pod setup
 ```
 
-2. Finally, we need to make sure Xcode tools are usable from the command line. Open up Xcode and install or make sure Command Line Tools are installed:
+2. If you're still using a version of Xcode prior to Xcode 5, you'll need to make sure Xcode tools are usable from the command line. Open up Xcode and install or make sure Command Line Tools are installed:
 ```xml
 Preferences -> Downloads -> Components -> Command Line Tools -> Install
 ```
@@ -25,7 +25,7 @@ Preferences -> Downloads -> Components -> Command Line Tools -> Install
 ## Step 0: Setting Up a Unit Test Target
 > If your project already has a Unit Test Target, **skip this step**.
 >
-> Before adding Kiwi to your project, you need a Unit Test Target that is run by Xcode during testing. If you checked "Add Unit Tests" in the project wizard when creating your project or subsequently added a Unit Test Target to your project, then everything should be good to go.
+> Before adding Kiwi to your project, you need a Unit Test Target that is run by Xcode during testing. If you're using Xcode 5, this unit test target is included by default when you create a new project. Otherwise, check the "Add Unit Tests" option in the project wizard when creating your project, or manually add a Unit Test Target.
 
 Select the project in the Project Navigator and observe the targets of the project. If there is already a Unit Test Target, **skip this step**. Otherwise, we need to add one.
 
