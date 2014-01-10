@@ -1,7 +1,7 @@
 This is the official documentation for Kiwi.
 
 Kiwi 2.0 is the most recent version of Kiwi and is in active development.<br/>
-Kiwi 1.0 is the legacy version of Kiwi and is no longer updated (but it works!)
+Kiwi 1.0 is the legacy version of Kiwi and is no longer updated
 
 ### Support
 
