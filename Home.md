@@ -26,7 +26,7 @@ If you wish to discuss Kiwi or unit test related topics, request help from the c
 * [Test Driving iOS Development with Kiwi - Daniel Steinberg](http://itunes.apple.com/us/book/test-driving-ios-development/id502345143?mt=11)
 
 
-## Installing (legacy) Kiwi 1.0
+## Installing Legacy Kiwi 1.0
 * [Guide: Up and Running with Kiwi](https://github.com/allending/Kiwi/wiki/Guide:-Up-and-Running-with-Kiwi)
 * [Guide: Up and Running with Kiwi using CocoaPods](https://github.com/allending/Kiwi/wiki/Up-and-Running-with-CocoaPods)
 * [Guide: Up and Running with Kiwi for Mac](https://github.com/allending/Kiwi/wiki/Up-and-Running-with-Kiwi-for-Mac)
