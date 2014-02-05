@@ -2,33 +2,33 @@
 
 ### Expectations
 
-Expectations are the language you use to verify object behavior in your examples. An expectation has the form `[[subject should] someCondition:anArgument]`, where `[subject should]` is the type of expectation and `... someCondition:anArgument]` is the matcher expression.
+Expectations are the language you use to verify object behavior in your examples. An expectation has the form ` [ [subject should] someCondition:anArgument]`, where ` [subject should] ` is the type of expectation and `... someCondition:anArgument]` is the matcher expression.
 
 ```objective-c
 	id car = [Car car];
 	[car shouldNotBeNil];
-	[[car should] beKindOfClass:[Car class]];
-	[[car shouldNot] conformToProtocol:@protocol(FlyingMachine)];
-	[[[car should] have:4] wheels];
-	[[theValue(car.speed) should] equal:theValue(42.0f)];
-	[[[car should] receive] changeToGear:3];
+	[ [car should] beKindOfClass:[Car class]];
+	[ [car shouldNot] conformToProtocol:@protocol(FlyingMachine)];
+	[ [ [car should] have:4] wheels];
+	[ [theValue(car.speed) should] equal:theValue(42.0f)];
+	[ [ [car should] receive] changeToGear:3];
 ```
 
 ### should and shouldNot
 
 `[subject should]` and `[subject shouldNot]` are expressions that prepare a receiver to receive an expectation matcher. They are followed by the actual match expression that is to be evaluated.
 
-By default, subject guards are also created when `[subject should]` and `[subject shouldNot]` are used. A message sent to `nil` would normally do nothing. However, you rarely want an expectation to pass trivially just because the subject is `nil`, so these expressions set up guards that make the example fail if they are left unacknowledged.
+By default, subject guards are also created when `[subject should ]` and `[subject shouldNot]` are used. A message sent to `nil` would normally do nothing. However, you rarely want an expectation to pass trivially just because the subject is `nil`, so these expressions set up guards that make the example fail if they are left unacknowledged.
 
 ### Wrapping Scalars
 
 With few exceptions, the parameters to matcher expressions are always objects (`id`s). Wherever a scalar (int, float, etc.) value needs to (and can) be used where an `id` is expected, it should be wrapped using the `theValue(aScalar)` macro. This is also the mechanism to use when a scalar value needs to be the subject of an expectation, and when the value of a `stub` needs to be a scalar.
 
 ```objective-c
-	[[theValue(1 + 1) should] equal:theValue(2)];
-	[[theValue(YES) shouldNot] equal:theValue(NO)];
-	[[theValue(20u) should] beBetween:theValue(1) and:theValue(30.0)];
-	[[theValue(animal.mass) should] beGreaterThan:theValue(42.0f)]
+	[ [theValue(1 + 1) should] equal:theValue(2)];
+	[ [theValue(YES) shouldNot] equal:theValue(NO)];
+	[ [theValue(20u) should] beBetween:theValue(1) and:theValue(30.0)];
+	[ [theValue(animal.mass) should] beGreaterThan:theValue(42.0f)]
 ```
 ### Message Patterns
 
@@ -37,101 +37,101 @@ Some Kiwi matchers supports expectations that use message patterns. When message
 Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs) apply when using message patterns.
 
 ```objective-c
-	[[[cruiser should] receive] jumpToStarSystemWithIndex:3];
+	[ [ [cruiser should] receive] jumpToStarSystemWithIndex:3];
 	[cruiser jumpToStarSystemWithIndex:3];
 ```
 ### Expectations: Values and Numerics
 
 * `[subject shouldNotBeNil]`
 * `[subject shouldBeNil]`
-* `[[subject should] beIdenticalTo:(id)anObject]` - compares id's
-* `[[subject should] equal:(id)anObject]`
-* `[[subject should] equal:(double)aValue withDelta:(double)aDelta]`
-* `[[subject should] beWithin:(id)aDistance of:(id)aValue]`
-* `[[subject should] beLessThan:(id)aValue]`
-* `[[subject should] beLessThanOrEqualTo:(id)aValue]`
-* `[[subject should] beGreaterThan:(id)aValue]`
-* `[[subject should] beGreaterThanOrEqualTo:(id)aValue]`
-* `[[subject should] beBetween:(id)aLowerEndpoint and:(id)anUpperEndpoint]`
-* `[[subject should] beInTheIntervalFrom:(id)aLowerEndpoint to:(id)anUpperEndpoint]`
-* `[[subject should] beTrue]`
-* `[[subject should] beFalse]`
-* `[[subject should] beYes]`
-* `[[subject should] beNo]`
-* `[[subject should] beZero]`
+* `[ [subject should] beIdenticalTo:(id)anObject]` - compares id's
+* `[ [subject should] equal:(id)anObject]`
+* `[ [subject should] equal:(double)aValue withDelta:(double)aDelta]`
+* `[ [subject should] beWithin:(id)aDistance of:(id)aValue]`
+* `[ [subject should] beLessThan:(id)aValue]`
+* `[ [subject should] beLessThanOrEqualTo:(id)aValue]`
+* `[ [subject should] beGreaterThan:(id)aValue]`
+* `[ [subject should] beGreaterThanOrEqualTo:(id)aValue]`
+* `[ [subject should] beBetween:(id)aLowerEndpoint and:(id)anUpperEndpoint]`
+* `[ [subject should] beInTheIntervalFrom:(id)aLowerEndpoint to:(id)anUpperEndpoint]`
+* `[ [subject should] beTrue]`
+* `[ [subject should] beFalse]`
+* `[ [subject should] beYes]`
+* `[ [subject should] beNo]`
+* `[ [subject should] beZero]`
 
 ### Expectations: Substring Matching
 
-* `[[subject should] containString:(NSString*)substring]`
-* `[[subject should] containString:(NSString*)substring  options:(NSStringCompareOptions)options]`
-* `[[subject should] startWithString:(NSString*)prefix]`
-* `[[subject should] endWithString:(NSString*)suffix]`
+* `[ [subject should] containString:(NSString*)substring]`
+* `[ [subject should] containString:(NSString*)substring  options:(NSStringCompareOptions)options]`
+* `[ [subject should] startWithString:(NSString*)prefix]`
+* `[ [subject should] endWithString:(NSString*)suffix]`
 
 ```objective-c
-	[[@"Hello, world!" should] containString:@"world"];
-	[[@"Hello, world!" should] containString:@"WORLD" options:NSCaseInsensitiveSearch];
-	[[@"Hello, world!" should] startWithString:@"Hello,"];
-	[[@"Hello, world!" should] endWithString:@"world!"];
+	[ [@"Hello, world!" should] containString:@"world"];
+	[ [@"Hello, world!" should] containString:@"WORLD" options:NSCaseInsensitiveSearch];
+	[ [@"Hello, world!" should] startWithString:@"Hello,"];
+	[ [@"Hello, world!" should] endWithString:@"world!"];
 ```
 
 ### Expectations: Regular-Expression Pattern Matching
 
-* `[[subject should] matchPattern:(NSString*)pattern]`
-* `[[subject should] matchPattern:(NSString*)pattern options:(NSRegularExpressionOptions)options]`
+* `[ [subject should] matchPattern:(NSString*)pattern]`
+* `[ [subject should] matchPattern:(NSString*)pattern options:(NSRegularExpressionOptions)options]`
 
 ```objective-c
-	[[@"ababab" should] matchPattern:@"(ab)+"];
-	[[@" foo " shouldNot] matchPattern:@"^foo$"];
-	[[@"abABab" should] matchPattern:@"(ab)+"] options:NSRegularExpressionCaseInsensitive];
+	[ [@"ababab" should] matchPattern:@"(ab)+"];
+	[ [@" foo " shouldNot] matchPattern:@"^foo$"];
+	[ [@"abABab" should] matchPattern:@"(ab)+"] options:NSRegularExpressionCaseInsensitive];
 ```
 
 ### Expectations: Count changes
 
-* `[[theBlock(^{ ... }) should] change:^{ return (NSInteger)count; }]`
-* `[[theBlock(^{ ... }) should] change:^{ return (NSInteger)count; } by:+1]`
-* `[[theBlock(^{ ... }) should] change:^{ return (NSInteger)count; } by:-1]`
+* `[ [theBlock(^{ ... }) should] change:^{ return (NSInteger)count; }]`
+* `[ [theBlock(^{ ... }) should] change:^{ return (NSInteger)count; } by:+1]`
+* `[ [theBlock(^{ ... }) should] change:^{ return (NSInteger)count; } by:-1]`
 
 Example:
 
 ```objective-c
-	[[theBlock(^{
+	[ [theBlock(^{
 	    [array addObject:@"foo"];
 	}) should] change:^{ return (NSInteger)[array count]; } by:+1];
   
-	[[theBlock(^{
+	[ [theBlock(^{
 	    [array addObject:@"bar"];
 	    [array removeObject:@"foo"];
 	}) shouldNot] change:^{ return (NSInteger)[array count]; }];
 
-	[[theBlock(^{
+	[ [theBlock(^{
 	    [array removeObject:@"bar"];
 	}) should] change:^{ return (NSInteger)[array count]; } by:-1];
 ```
 
 ### Expectations: Object Testing
 
-* `[[subject should] beKindOfClass:(Class)aClass]`
-* `[[subject should] beMemberOfClass:(Class)aClass]`
-* `[[subject should] conformToProtocol:(Protocol *)aProtocol]`
-* `[[subject should] respondToSelector:(SEL)aSelector]`
+* `[ [subject should] beKindOfClass:(Class)aClass]`
+* `[ [subject should] beMemberOfClass:(Class)aClass]`
+* `[ [subject should] conformToProtocol:(Protocol *)aProtocol]`
+* `[ [subject should] respondToSelector:(SEL)aSelector]`
 
 ### Expectations: Collections
 
 With collection subjects:
 
-* `[[subject should] beEmpty]`
-* `[[subject should] contain:(id)anObject]`
-* `[[subject should] containObjectsInArray:(NSArray *)anArray]`
-* `[[subject should] containObjects:(id)firstObject, ...]`
-* `[[subject should] haveCountOf:(NSUInteger)aCount]`
-* `[[subject should] haveCountOfAtLeast:(NSUInteger)aCount]`
-* `[[subject should] haveCountOfAtMost:(NSUInteger)aCount]`
+* `[ [subject should] beEmpty]`
+* `[ [subject should] contain:(id)anObject]`
+* `[ [subject should] containObjectsInArray:(NSArray *)anArray]`
+* `[ [subject should] containObjects:(id)firstObject, ...]`
+* `[ [subject should] haveCountOf:(NSUInteger)aCount]`
+* `[ [subject should] haveCountOfAtLeast:(NSUInteger)aCount]`
+* `[ [subject should] haveCountOfAtMost:(NSUInteger)aCount]`
 
 With collection keys:
 
-* `[[[subject should] have:(NSUInteger)aCount] collectionKey]`
-* `[[[subject should] haveAtLeast:(NSUInteger)aCount] collectionKey]`
-* `[[[subject should] haveAtMost:(NSUInteger)aCount] collectionKey]`
+* `[ [ [subject should] have:(NSUInteger)aCount] collectionKey]`
+* `[ [ [subject should] haveAtLeast:(NSUInteger)aCount] collectionKey]`
+* `[ [ [subject should] haveAtMost:(NSUInteger)aCount] collectionKey]`
 
 If subject is a collection (e.g. NSArray), `collectionKey` can be anything since it is just syntactic sugar (`items`, for example). Otherwise, collectionKey should be a message that can be sent to subject and returns the collection to be checked against.
 
