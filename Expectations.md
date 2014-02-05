@@ -6,7 +6,7 @@ Expectations are the language you use to verify object behavior in your examples
 
 ```objective-c
 	id car = [Car car];
-	[car shouldNotBeNil];
+	[ [car shouldNot] beNil];
 	[ [car should] beKindOfClass:[Car class]];
 	[ [car shouldNot] conformToProtocol:@protocol(FlyingMachine)];
 	[ [ [car should] have:4] wheels];
@@ -42,8 +42,8 @@ Note that some [caveats](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs)
 ```
 ### Expectations: Values and Numerics
 
-* `[subject shouldNotBeNil]`
-* `[subject shouldBeNil]`
+* `[ [subject shouldNot] beNil]`
+* `[ [subject should] beNil]`
 * `[ [subject should] beIdenticalTo:(id)anObject]` - compares id's
 * `[ [subject should] equal:(id)anObject]`
 * `[ [subject should] equal:(double)aValue withDelta:(double)aDelta]`
