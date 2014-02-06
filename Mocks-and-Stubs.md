@@ -6,16 +6,16 @@ Mocks are objects that imitate a class, or look like they conform to a protocol.
 
 ```objective-c
 	id carMock = [Car mock];
-	[[carMock should] beMemberOfClass:[Car class]];
-	[[carMock should] receive:@selector(currentGear) andReturn:theValue(3)];
-	[[theValue(carMock.currentGear) should] equal:theValue(3)];
+	[ [carMock should] beMemberOfClass:[Car class]];
+	[ [carMock should] receive:@selector(currentGear) andReturn:theValue(3)];
+	[ [theValue(carMock.currentGear) should] equal:theValue(3)];
 	
 	id carNullMock = [Car nullMock];
-	[[theValue(carNullMock.currentGear) should] equal:theValue(0)];
+	[ [theValue(carNullMock.currentGear) should] equal:theValue(0)];
 	[carNullMock applyBrakes];
 	
 	id flyerMock = [KWMock mockForProtocol:@protocol(FlyingMachine)];
-	[[flyerMock should] conformToProtocol:@protocol(FlyingMachine)];
+	[ [flyerMock should] conformToProtocol:@protocol(FlyingMachine)];
 	[flyerMock stub:@selector(dragCoefficient) andReturn:theValue(17.0f)];
 	
 	id flyerNullMock = [KWMock nullMockForProtocol:@protocol(FlyingMachine)];
@@ -68,23 +68,23 @@ Stubbing selectors:
 
 Stubbing message patterns:
 
-* `[[subject stub] *messagePattern*]`
-* `[[subject stubAndReturn:(id)aValue] *messagePattern*]`
+* `[ [subject stub] *messagePattern*]`
+* `[ [subject stubAndReturn:(id)aValue] *messagePattern*]`
 
 Example:
 
 ```objective-c
 	id cruiser = [Cruiser cruiser];
-	[[cruiser stubAndReturn:theValue(42.0f)] energyLevelInWarpCore:7];
+	[ [cruiser stubAndReturn:theValue(42.0f)] energyLevelInWarpCore:7];
 	float energyLevel = [cruiser energyLevelInWarpCore:7];
-	[[theValue(energyLevel) should] equal:theValue(42.0f)];
+	[ [theValue(energyLevel) should] equal:theValue(42.0f)];
 	
 	[Cruiser stub:@selector(classification) andReturn:@"Not a moon"];
-	[[[Cruiser classification] should] equal:@"Not a moon"];
+	[ [ [Cruiser classification] should] equal:@"Not a moon"];
 	
 	id mock = [Animal mock];
 	[mock stub:@selector(species) andReturn:@"P. tigris"];
-	[[mock.species should] equal:@"P. tigris"];
+	[ [mock.species should] equal:@"P. tigris"];
 ```
 
 ### Capturing Arguments
