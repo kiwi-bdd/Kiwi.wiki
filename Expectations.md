@@ -90,7 +90,7 @@ Example:
 ```objective-c
     [[@"ababab" should] matchPattern:@"(ab)+"];
     [[@" foo " shouldNot] matchPattern:@"^foo$"];
-    [[@"abABab" should] matchPattern:@"(ab)+"] options:NSRegularExpressionCaseInsensitive];
+    [[@"abABab" should] matchPattern:@"(ab)+" options:NSRegularExpressionCaseInsensitive];
 ```
 
 ### Expectations: Count changes
