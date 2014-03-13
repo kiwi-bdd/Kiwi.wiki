@@ -34,6 +34,7 @@ Example:
     [[theValue(20u) should] beBetween:theValue(1) and:theValue(30.0)];
     [[theValue(animal.mass) should] beGreaterThan:theValue(42.0f)]
 ```
+
 ### Message Patterns
 
 Some Kiwi matchers supports expectations that use message patterns. When message patterns are used, they show up last in an expectation, and look like a message that would be a valid message to the subject. In the example below, `jumpToStarSystemWithIndex:3` is the message pattern.
@@ -46,6 +47,7 @@ Example:
     [[[cruiser should] receive] jumpToStarSystemWithIndex:3];
     [cruiser jumpToStarSystemWithIndex:3];
 ```
+
 ### Expectations: Values and Numerics
 
 * `[[subject shouldNot] beNil]`
@@ -222,6 +224,24 @@ Example:
     [cruiser energyLevelInWarpCore:7];
     float energyLevel = [cruiser energyLevelInWarpCore:7];
     [[theValue(energyLevel) should] equal:theValue(42.0f)];
+```
+
+### Expectations: Notifications
+
+* `[[@"MyNotification" should] bePosted];`
+* `[[@"MyNotification" should] bePostedWithObject:(id)object];`
+* `[[@"MyNotification" should] bePostedWithUserInfo:(NSDictionary *)userInfo];`
+* `[[@"MyNotification" should] bePostedWithObject:(id)object andUserInfo:(NSDictionary *)userInfo];`
+* `[[@"MyNotification" should] bePostedEvaluatingBlock:^(NSNotification *note)block];`
+
+Example:
+
+```objective-c
+[[@"MyNotification" should] bePosted];
+
+NSNotification *myNotification = [NSNotification notificationWithName:@"MyNotification"
+                                                               object:nil];
+[[NSNotificationCenter defaultCenter] postNotification:myNotification];
 ```
 
 ### Expectations: Async Calls
