@@ -237,11 +237,11 @@ Example:
 Example:
 
 ```objective-c
-[[@"MyNotification" should] bePosted];
+    [[@"MyNotification" should] bePosted];
 
-NSNotification *myNotification = [NSNotification notificationWithName:@"MyNotification"
-                                                               object:nil];
-[[NSNotificationCenter defaultCenter] postNotification:myNotification];
+    NSNotification *myNotification = [NSNotification notificationWithName:@"MyNotification"
+                                                                   object:nil];
+    [[NSNotificationCenter defaultCenter] postNotification:myNotification];
 ```
 
 ### Expectations: Async Calls
