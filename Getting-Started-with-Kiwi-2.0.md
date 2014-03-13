@@ -67,13 +67,15 @@ The Unit Test Target should now be in your project. Remember the name of your Un
 
     # Add Kiwi as an exclusive dependency for the AmazingAppTests target
     target :AmazingAppTests, :exclusive => true do
-       pod 'Kiwi'
+      pod 'Kiwi'
     end
+    ```
 
-    # If you're using Xcode 5 with a brand new project
-    # (XCTest based instead of OCUnit based) use this instead:
+    If you're using Xcode 5 with a brand new project (XCTest based instead of OCUnit based) use this instead:
+
+    ```ruby
     target :AmazingAppTests, :exclusive => true do
-        pod 'Kiwi/XCTest'
+      pod 'Kiwi/XCTest'
     end
     ```
 
