@@ -12,15 +12,17 @@ Xcode | iOS | OS X
 > In modern iOS and OS X development, you inevitably end up using open source libraries (e.g. [AFNetworking](https://github.com/AFNetworking/AFNetworking)) in your projects. This results in additional complexity in library management. CocoaPods makes this less painful and is our preferred library management tool.
 
 1. Install CocoaPods:
-```xml
-$ [sudo] gem install cocoapods
-$ pod setup
-```
+
+    ```xml
+    $ [sudo] gem install cocoapods
+    $ pod setup
+    ```
 
 2. If you're still using a version of Xcode prior to Xcode 5, you'll need to make sure Xcode tools are usable from the command line. Open up Xcode and install or make sure Command Line Tools are installed:
-```xml
-Preferences -> Downloads -> Components -> Command Line Tools -> Install
-```
+
+    ```xml
+    Preferences -> Downloads -> Components -> Command Line Tools -> Install
+    ```
 
 ## Step 0: Setting Up a Unit Test Target
 > If your project already has a Unit Test Target, **skip this step**.
@@ -35,9 +37,10 @@ Select the project in the Project Navigator and observe the targets of the proje
 
 1. Select the project in the Project Navigator.
 2. Add a "Cocoa Touch Unit Testing Bundle" to the project:
-```xml
-File -> New -> Target... -> Other -> Cocoa Touch Unit Testing Bundle
-```
+
+    ```xml
+    File -> New -> Target... -> Other -> Cocoa Touch Unit Testing Bundle
+    ```
 3. Give your Unit Test Target an appropriate name (e.g. "AmazingAppTests"). Make sure the "Project" setting accurately reflects the project you want to test and click "Finish".
 
 The Unit Test Target should now be in your project. Remember the name of your Unit Test Target ("AmazingAppTests" above) before moving on.
@@ -48,40 +51,43 @@ The Unit Test Target should now be in your project. Remember the name of your Un
 
 1. First, **close** Xcode. You'll be reopening the project later.
 2. Create a new file named `Podfile` in the directory that contains the your `.xcodeproj` file, or edit it if it already exists. Adapt the `Podfile` to look like below. Make sure to use the target name from the previous step.
-```ruby
-# Podfile
 
-# Select the appropriate platform below
-# Specify the minimum supported iOS version (or later) required by Kiwi
-platform :ios, '5.0'
-# platform :osx
+    ```ruby
+    # Podfile
 
-#
-# Some other entries might already exist in the file
-# ...
-#
+    # Select the appropriate platform below
+    # Specify the minimum supported iOS version (or later) required by Kiwi
+    platform :ios, '5.0'
+    # platform :osx
 
-# Add Kiwi as an exclusive dependency for the AmazingAppTests target
-target :AmazingAppTests, :exclusive => true do
-   pod 'Kiwi'
-end
+    #
+    # Some other entries might already exist in the file
+    # ...
+    #
 
-# If you're using Xcode 5 with a brand new project
-# (XCTest based instead of OCUnit based) use this instead:
-target :AmazingAppTests, :exclusive => true do
-   pod 'Kiwi/XCTest'
-end
-```
+    # Add Kiwi as an exclusive dependency for the AmazingAppTests target
+    target :AmazingAppTests, :exclusive => true do
+       pod 'Kiwi'
+    end
+
+    # If you're using Xcode 5 with a brand new project
+    # (XCTest based instead of OCUnit based) use this instead:
+    target :AmazingAppTests, :exclusive => true do
+        pod 'Kiwi/XCTest'
+    end
+    ```
 
 3. Install your project's pods. CocoaPods will then download and configure the required libraries for your project:
-```xml
-$ pod install
-```
+
+    ```xml
+    $ pod install
+    ```
 
 4. Heed the advice CocoaPods provides you. Henceforth, you shall use the `.xcworkspace` file to work on your project:
-```xml
-$ open myproject.xcworkspace
-```
+
+    ```xml
+    $ open myproject.xcworkspace
+    ```
 
 ## Step 2: Unit Test Target Configuration
 > This part is tricky. Read carefully.
@@ -110,15 +116,20 @@ All the steps below refer to both "Debug" and "Release" configurations where rel
 > Xcode uses something called a "Scheme" to figure out what targets to build and settings to use when building and running a product. Schemes can be added and configured in a multitude of fashions so we will focus here on the simplest case that can be adapted to most environments.
 
 1. Open the Scheme Management window:
-```xml
-Product -> Scheme -> Manage Schemes...
-```
-I'm going to be frank. I have no idea what you are going to see here - depending on the Create Your Own Adventure path you used to get here, there may be one or several schemes listed here. Luckily, we have a clear goal. We want to modify the scheme used to run our application to have a "Test" action that uses our Unit Test Target.
+
+    ```xml
+    Product -> Scheme -> Manage Schemes...
+    ```
+
+    I'm going to be frank. I have no idea what you are going to see here - depending on the Create Your Own Adventure path you used to get here, there may be one or several schemes listed here. Luckily, we have a clear goal. We want to modify the scheme used to run our application to have a "Test" action that uses our Unit Test Target.
+
 2. Select the scheme that corresponds to the one you are using to run your application. If you do not understand the meaning of this, then select the scheme that is named the same as your project. If no such scheme exists, then ... guess. Really. And then email me.
+
 3. Edit the scheme:
-```xml
-Edit ...
-```
+
+    ```xml
+    Edit ...
+    ```
 4. Select the "Test" action on the left side pane.
 5. Ensure that your Unit Test Target is listed and checked in the "Tests" listing. Use the `+` button to add it here if it does not show up.
 
@@ -128,35 +139,41 @@ Done and done!
 > We can finally get down to the business of writings actual tests. This is the step you will repeat when writing tests for different parts of your application. We will create a trivial test case to make sure everything is set up correctly.
 
 1. Right click your project and add a new test case to the project:
-```xml
-# iOS
-New File... -> Cocoa Touch -> Objective-C test case class
-# OSX
-New File... -> Cocoa -> Objective-C test case class
-```
+
+    ```xml
+    # iOS
+    New File... -> Cocoa Touch -> Objective-C test case class
+    # OSX
+    New File... -> Cocoa -> Objective-C test case class
+    ```
+
 2. Name the class SampleSpec and select "Next".
 3. Make sure that only the Unit Test Target is checked and then select "Create". This makes it so that the code for the test only exists in the Unit Test Target and not your application.
 4. Delete the `.h` file that Xcode generated automatically. You can also move the `.m` file somewhere else as your heart desires.
 5. Open `.m` file and replace the contents with below:
-```objectivec
-#import "Kiwi.h"
 
-SPEC_BEGIN(MathSpec)
+    ```objectivec
+    #import "Kiwi.h"
 
-describe(@"Math", ^{
-    it(@"is pretty cool", ^{
-        NSUInteger a = 16;
-        NSUInteger b = 26;
-        [[theValue(a + b) should] equal:theValue(43)];
+    SPEC_BEGIN(MathSpec)
+
+    describe(@"Math", ^{
+        it(@"is pretty cool", ^{
+            NSUInteger a = 16;
+            NSUInteger b = 26;
+            [[theValue(a + b) should] equal:theValue(43)];
+        });
     });
-});
 
-SPEC_END
-```
+    SPEC_END
+    ```
+
 6. Make sure the scheme you set up in Step 3 above is selected in the run bar. If applicable, it is recommended you select the simulator for now. Time to run tests. Press Cmd-U (the default hotkey) or:
-```xml
-Product -> Test
-```
+
+    ```xml
+    Product -> Test
+    ```
+
 7. Let Xcode go through its machinations and at some point your tests should run.After a short time, Xcode should report an error. Success! Xcode should also helpfully pop up the Issue Navigator (fourth tab in the left hand pane).
 9. Click on the single failure, which should open up the exact location of the problem in Xcode.
 10. Fix the error - if you need to ask how...
