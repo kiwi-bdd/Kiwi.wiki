@@ -158,9 +158,7 @@ Example:
 ```
 ### Expectations: Interactions and Messages
 
-These expectations verify that specific messages are received by a subject between the period the expectation was created and the end of an example.
-
-As a convenience, expectations that contain `andReturn:(id)aValue` will `stub` the specified selector or message pattern.
+These expectations verify that specific messages are received by a subject between the period the expectation was created and the end of an example. These expectations also stub the specified selector or message pattern, so the original implementation will **not** be executed.
 
 These expectations can be set on both real objects and mocks, but some caveats apply when setting `receive` expectations.
 
