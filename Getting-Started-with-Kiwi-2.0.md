@@ -96,7 +96,7 @@ The Unit Test Target should now be in your project. Remember the name of your Un
 >
 > The goal of this step is to ensure that (i) the Unit Test Target can be built correctly, and (ii) the built Unit Test Target is loaded and injected correctly into the application executable when running tests.
 >
-> Before moving on, lets talk about the Unit Test Target for a second. The way Kiwi works is that you write tests (also called specs) that test your application code. Your application code (such as .m files) will be built in your application target, while your tests should be build in your Unit Test Target. Consequently, make sure that all test files you create are added to the Unit Test Target.
+> Before moving on, lets talk about the Unit Test Target for a second. The way Kiwi works is that you write tests (also called specs) that test your application code. Your application code (such as .m files) will be built in your application target, while your tests should be built in your Unit Test Target. Consequently, make sure that all test files you create are added to the Unit Test Target.
 
 All the steps below refer to both "Debug" and "Release" configurations where relevant. 
 
@@ -138,7 +138,7 @@ All the steps below refer to both "Debug" and "Release" configurations where rel
 Done and done!
 
 ## Step 4: Write a Test
-> We can finally get down to the business of writings actual tests. This is the step you will repeat when writing tests for different parts of your application. We will create a trivial test case to make sure everything is set up correctly.
+> We can finally get down to the business of writing actual tests. This is the step you will repeat when writing tests for different parts of your application. We will create a trivial test case to make sure everything is set up correctly.
 
 1. Right click your project and add a new test case to the project:
 
