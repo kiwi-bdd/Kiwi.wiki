@@ -5,7 +5,7 @@ Kiwi 1.0 is the legacy version of Kiwi and is no longer updated
 
 ### Support
 
-If you find a bug or have a feature request for Kiwi, please [open an issue](https://github.com/allending/Kiwi/issues).
+If you find a bug or have a feature request for Kiwi, please [open an issue](https://github.com/kiwi-bdd/Kiwi/issues).
 
 If you wish to discuss Kiwi or unit test related topics, request help from the community or sound off, [please use the Google Groups Discussion forum](https://groups.google.com/forum/m/#!forum/kiwi-bdd).  Please sign up to updates on the forum so that you are notified of new topics and can help others on their journey with Kiwi and unit testing.
 
@@ -27,6 +27,6 @@ If you wish to discuss Kiwi or unit test related topics, request help from the c
 
 
 ## Installing Legacy Kiwi 1.0
-* [Guide: Up and Running with Kiwi](https://github.com/allending/Kiwi/wiki/Guide:-Up-and-Running-with-Kiwi)
-* [Guide: Up and Running with Kiwi using CocoaPods](https://github.com/allending/Kiwi/wiki/Up-and-Running-with-CocoaPods)
-* [Guide: Up and Running with Kiwi for Mac](https://github.com/allending/Kiwi/wiki/Up-and-Running-with-Kiwi-for-Mac)
+* [Guide: Up and Running with Kiwi](https://github.com/kiwi-bdd/Kiwi/wiki/Guide:-Up-and-Running-with-Kiwi)
+* [Guide: Up and Running with Kiwi using CocoaPods](https://github.com/kiwi-bdd/Kiwi/wiki/Up-and-Running-with-CocoaPods)
+* [Guide: Up and Running with Kiwi for Mac](https://github.com/kiwi-bdd/Kiwi/wiki/Up-and-Running-with-Kiwi-for-Mac)
