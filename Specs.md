@@ -58,7 +58,7 @@
     
                 pending(@"something unimplemented", ^{
                 });
-            })
+            });
         });
     });
     
