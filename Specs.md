@@ -66,4 +66,4 @@
 ```
 
 ### Stubs in Examples
-All [stubs](https://github.com/allending/Kiwi/wiki/Mocks-and-Stubs) are always cleared at the end of a spec example (an `it` block).
+All [stubs](https://github.com/kiwi-bdd/Kiwi/wiki/Mocks-and-Stubs#stubs) are always cleared at the end of a spec example (an `it` block).
