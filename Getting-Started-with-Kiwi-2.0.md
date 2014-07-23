@@ -75,9 +75,10 @@ The Unit Test Target should now be in your project. Remember the name of your Un
 
     ```ruby
     target :AmazingAppTests, :exclusive => true do
-      pod 'Kiwi/XCTest'
+      pod 'Kiwi'
     end
     ```
+    **Same as above. Edited because it pointed to Kiwi/XCTest target which has been removed in Kiwi 2.3.0 onwards**
 
 3. Install your project's pods. CocoaPods will then download and configure the required libraries for your project:
 
