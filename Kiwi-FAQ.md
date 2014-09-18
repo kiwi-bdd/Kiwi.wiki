@@ -22,7 +22,7 @@ A: The basic difficulty with this is that Xcode's command-line tool, xcodebuild,
 ### Q: How do I run a single spec (describe/context/it)?
 A: Kiwi supports running a single spec via setting the environment variable `KW_SPEC`. Set this to `<file name>:<line number of spec>` before executing the tests. For Xcode users, there is a plugin [jerrymarino/CedarShortcuts](https://github.com/jerrymarino/CedarShortcuts), that enables a keyboard shortcut to execute the spec under the cursor.
 
-### Q: I'm having trouble running my specs with Xcode 6 and Kiwi (as installed by CocoaPods). I'm seeing a `The bundle "MyAppTests.xctest" couldn't be loaded` kind of error. What should I do?
+### Q: I'm having trouble running my specs with Xcode 6 and Kiwi (as installed by CocoaPods). I'm seeing a `The bundle "MyAppTests.xctest" couldn't be loaded` error. What should I do?
 A: After upgrading your project to Xcode 6, you may be unable to load your test bundle. If you are using the latest **released** version of Kiwi (2.3 as of this writing), you are possibly seeing this error. Specifically tell your `Podfile` to use the `head` of the Kiwi repo like so:
 
 ```
