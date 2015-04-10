@@ -191,7 +191,7 @@ You've successfully set up your environment to run tests for your application. R
 
 With any luck, you now know enough to set up Kiwi tests in your projects. The next tough part is figuring out what and how to test without it being a waste of your time.
 
-The Kiwi wiki will be expanded in the future with additional guides (feel free to contribute!). Until then, a great place to continue learning about proper testing is the [Kiwi Book](http://editorscut.com/Books/001kiwi/001kiwi-details.html) by Daniel Steinberg. The instructions about setup are slightly out of date, but the content is solid.
+The Kiwi wiki will be expanded in the future with additional guides (feel free to contribute!). Until then, a great place to continue learning about proper testing is the [Kiwi Book](https://itunes.apple.com/us/book/test-driving-ios-development/id502345143?ls=1&mt=11) by Daniel Steinberg. The instructions about setup are slightly out of date, but the content is solid.
 
 ## Feedback
 For feedback, email allen@lentor.io.
