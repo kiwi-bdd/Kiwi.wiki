@@ -15,7 +15,7 @@
 * `it(aString, aBlock)` declares an example. This is where actual expectations on objects should go.
 * `specify(aBlock)` declares an example without description. This can be used for straightforward expectations. 
 * `pending(aString, aBlock)` doesn't do anything other than log a pending message to the output when run.
-* `let(subject, aBlock)` declares a local helper variable that is re-initialized before every example.
+* `let(subject, aBlock)` declares a local helper variable that is re-initialized before every `it` block in all enclosed contexts.
 
 ### Example
 
@@ -28,7 +28,7 @@
         registerMatchers(@"BG"); // Registers BGTangentMatcher, BGConvexMatcher, etc.
         
         context(@"a state the component is in", ^{
-            let(variable, ^{
+            let(variable, ^{ // Occurs before each enclosed "it"
                 return [MyClass instance];
             });
     
