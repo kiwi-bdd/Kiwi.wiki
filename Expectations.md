@@ -195,11 +195,11 @@ float energyLevel = [subject energyLevelInWarpCore:7];
 [[theValue(energyLevel) should] equal:theValue(42.0f)];
 ```
 
-Note that you can replace arguments with the `any()` wild-card. This is useful if you only care about some arguments:
+Note that you can replace arguments with the `kw_any()` wild-card. This is useful if you only care about some arguments:
 
 ```objective-c
 id subject = [Robot robot];
-[[subject should] receive:@selector(speak:afterDelay:whenDone:) withArguments:@"Hello world",any(),any()];
+[[subject should] receive:@selector(speak:afterDelay:whenDone:) withArguments:@"Hello world", kw_any(), kw_any()];
 [subject speak:@"Hello world" afterDelay:3 whenDone:nil];
 ```
 
